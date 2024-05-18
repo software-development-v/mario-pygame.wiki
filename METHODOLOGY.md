@@ -15,7 +15,7 @@ Our team has decided to adopt the Scrum methodology for our project. Scrum is an
 * **Jose Manuel Morales Patty:** Scrum Master | DevOps | Developer
 * **Denis Gandarillas Delgado:** Team Lead | Developer
 * **Daniel Espinoza Escalera:** Product Owner | Developer
-* **Victor Alejandro Cespedes Cartagena: ** Developer
+* **Victor Alejandro Cespedes Cartagena:** Developer
 * **Jheremy Tancara Zambrana:** Software Architect | Developer
 * **Jefersson Coronel Lavadenz:** Developer
 
