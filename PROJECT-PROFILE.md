@@ -1,6 +1,3 @@
-PROJECT PROFILE
----------------
-
 ### Introduction
 
 In the world of video games there are really classic games for many generations are those that managed to mark us and be part of our growth, one of those classic classics is the Super Mario Bros 1985 developed by Nintendo, this game became an iconic reference of video games. This project seeks to take advantage and improve the techniques and project management by recreating this classic, keeping the main features and putting a touch of unique and personalized flavor.
