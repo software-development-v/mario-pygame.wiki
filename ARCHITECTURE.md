@@ -1,4 +1,4 @@
-# ARCHITECTURE
+### Architecture
 
 ![whatsapp-image-2024-05-18-at-071746_bfe05303](https://github.com/software-development-v/mario-pygame/assets/135620350/b46f9e13-14a5-40a5-8fd6-189ef7dfd1d6)
 
