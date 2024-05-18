@@ -1,8 +1,6 @@
-#### **Project: Super Piton Bros**
-
-#### **Date: 18/05/24**
-
-#### **Group Members:**
+### Project: Super Piton Bros
+**Date: 18/05/24**
+**Group Members:**
 
 * Cespedes Cartagena Victor Alejandro
 * Coronel Lavadenz Jefersson Jhovanni
