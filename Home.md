@@ -1,8 +1,7 @@
-### Project Name**:** Super Piton Bros
+### **Project Name: Super Piton Bros**
 
-### By: Puro Pitón
+### **By: Puro Pitón**
 
-* * *
 
 #### **Introduction:**
 
