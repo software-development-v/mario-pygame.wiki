@@ -120,14 +120,17 @@ We use the following tools to ensure code quality and run tests:
 * **Black** for code formatting
 * **isort** for import sorting
 
-### Pull Request Process
+## Pull Request Process
 
 When you are ready to submit your changes, follow these steps:
 
-* You need to commit your changes using the \`git commit\` command - without a message, the husky hooks will be in charge of that.
-* You need to create a new branch with a semantic prefix (e.g., \`feature/\`. \`fix/\`, \`docs/\`) and a descriptive name.
-* Push your changes to the branch and open a pull request on GitHub.
-* Wait for the maintainers to review your pull request.
+- You need to commit your changes using the `git commit` command - without a
+  message the husky hooks will be in-charge of that.
+- You need to create a new branch with a semantic prefix (e.g.,
+  `feature/last_name/`, `fix/last_name/`, `docs/last_name/`), the last name of
+  the developer and a descriptive name.
+- Push your changes to the branch and open a pull request on GitHub.
+- Wait for the maintainers to review your pull request.
 
 ### Pull Request Review Guidelines
 
