@@ -52,20 +52,14 @@ Our team has decided to adopt the Scrum methodology for our project. Scrum is an
 
 ### Pocker Planing
 
-Our team decided to use 'Pocker Planning' for the estimation of effort for each ticket within the 'Sprint Planning' these will have by default an estimated time for the completion of the tasks according to the estimated values within the Fibonacci progression:
-
-* 1 - 6 hours
-* 2 - 12 hours
-* 3 - 1 day
-* 5 - 36 hours
-* 8 - 2 day
-* 13 - 60 hours
+Nuestro equipo decidió utilizar 'Pocker Planning' para la estimación del esfuerzo de cada ticket dentro del 'Sprint Planning' segun los numerode de la progresión de Fibonacci - `1, 2, 3, 5, 8, 13`
 
 ### Team Rules
 
 * Raise a flag at least 5 hours in advance and with a visible and tangible intent.
 * No absenteeism or arriving 20 minutes late to class without an excuse will be one absence, 5 absences will be a pizza for the team.
 * Each programmer is in charge of selecting the ticket or tickets to be worked in each sprint, always in order of priority.
+* Each user story will have its estimated time of completion.
 * If the programmer takes more than 70 percent of the estimated time for a ticket it should raise a flag.
 * Each ticket status change must be documented in the task comments in taiga.
 * The maximum value for estimating a task is 13 in poker planning.
