@@ -107,3 +107,19 @@ Palette:
 - ![#2d572c](https://via.placeholder.com/15/2d572c/000000?text=+) Forest Green (#2d572c)
 - ![#428341](https://via.placeholder.com/15/428341/000000?text=+) Green (#428341)
 - ![#6abb69](https://via.placeholder.com/15/6abb69/000000?text=+) Light Green (#6abb69)
+
+# Blocks
+
+## MAStery block
+
+Size: 16x16 pixels
+
+![MAStery Block](https://media-protected.taiga.io/attachments/7/8/a/3/8782842132b60ddea4964418b089317de536930796d1012d445b4860e9f8/mastery-block.gif?token=Zkt37w%3A5DKRfLXerTFB_AazR2U2gzpMneGklcbTHFTMj4JDvD4mbHTbFub155868B2NRF8os5MHqEDR5bl3KQV4eWDc-Q#_taiga-refresh=wikipage:2827495)
+
+Palette:
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#0c3484](https://via.placeholder.com/15/0c3484/000000?text=+) Navy Blue (#0c3484)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#001849](https://via.placeholder.com/15/001849/000000?text=+) Midnight Blue (#001849)
+- ![#a3a3a3](https://via.placeholder.com/15/a3a3a3/000000?text=+) Light Gray (#a3a3a3)
+- ![#2d2b2b](https://via.placeholder.com/15/2d2b2b/000000?text=+) Charcoal (#2d2b2b)
