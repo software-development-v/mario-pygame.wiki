@@ -123,3 +123,15 @@ Palette:
 - ![#001849](https://via.placeholder.com/15/001849/000000?text=+) Midnight Blue (#001849)
 - ![#a3a3a3](https://via.placeholder.com/15/a3a3a3/000000?text=+) Light Gray (#a3a3a3)
 - ![#2d2b2b](https://via.placeholder.com/15/2d2b2b/000000?text=+) Charcoal (#2d2b2b)
+
+## Brick Light
+
+Size: 16x16 pixels
+
+![Brick light](https://media-protected.taiga.io/attachments/0/c/f/a/01888e72faf55b60055e88e5cd5d919f55cf9c7fa26aace186f4f90fd254/brick-light.png?token=ZkuBUw%3AzCrilnMH0cDIV3ojI2t47VF5_VrxOw6FXIb0FLo4x-DRXR7wm93O-64BFuquw_GBky3EtP2ZbebYCU0WhujMBA#_taiga-refresh=wikipage:2827629)
+
+Palette:
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#ff4f00](https://via.placeholder.com/15/ff4f00/000000?text=+) Orange (#ff4f00)
+- ![#ff7f45](https://via.placeholder.com/15/ff7f45/000000?text=+) Coral (#ff7f45)
+- ![#f4692b](https://via.placeholder.com/15/f4692b/000000?text=+) Pumpkin (#f4692b)
