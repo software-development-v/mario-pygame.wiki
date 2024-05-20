@@ -27,6 +27,18 @@ Palette:
 - ![#6b07b2](https://via.placeholder.com/15/6b07b2/000000?text=+) Deep Purple (#6b07b2)
 - ![#7a4c00](https://via.placeholder.com/15/7a4c00/000000?text=+) Brown (#7a4c00)
 
+### El "Cumpa" Mendez
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/f/d/4/6/3a6145c8d1f10f5005f72185cf365a34e2dc6f47c43c015177badbfc0e28/el-cumpa-mendez-lvl-1.png?token=Zkq-Uw%3A-ZIbHMQwWtSu-np48iNCwnBMx74OwXtshcCU4I-dOL8LZtK7PfW5tOuSYp_da5Hx07xnfG4qusTE0PgEtAUTXQ#_taiga-refresh=wikipage:2809797)
+
+Palette:
+- ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
+- ![#d9b59c](https://via.placeholder.com/15/d9b59c/000000?text=+) Rosy Beige (#d9b59c)
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#b60000](https://via.placeholder.com/15/b60000/000000?text=+) Crimson (#b60000)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#454545](https://via.placeholder.com/15/454545/000000?text=+) Dark Gray (#454545)
+
 ## Players - Level 2
 Size: 32x32 pixels
 
@@ -54,3 +66,15 @@ Palette:
 - ![#3bb800](https://via.placeholder.com/15/3bb800/000000?text=+) Bright Green (#3bb800)
 - ![#6b07b2](https://via.placeholder.com/15/6b07b2/000000?text=+) Deep Purple (#6b07b2)
 - ![#7a4c00](https://via.placeholder.com/15/7a4c00/000000?text=+) Brown (#7a4c00)
+
+### El "Cumpa" Mendez
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/e/3/e/9/ead8885a7dc474647c7985895b4d822d9b17b3d91f3d8b53aef88347cfe6/el-cumpa-mendez-lvl-2.png?token=Zkq_Jw%3APqB0VZgIUY1Ez7tMokJhRQtheKgWMfr3CGVOnZqHarASNvShvX3hxh2u38Pj2nHRMd-kJ8HFVu9T-QE098zEQQ#_taiga-refresh=wikipage:2809804)
+
+Palette:
+- ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
+- ![#d9b59c](https://via.placeholder.com/15/d9b59c/000000?text=+) Rosy Beige (#d9b59c)
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#b60000](https://via.placeholder.com/15/b60000/000000?text=+) Crimson (#b60000)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#454545](https://via.placeholder.com/15/454545/000000?text=+) Dark Gray (#454545)
