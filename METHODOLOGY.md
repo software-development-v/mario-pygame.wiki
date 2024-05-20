@@ -247,7 +247,7 @@ By following this branch naming strategy, we ensure clarity and consistency in o
 
 ### Git Flow
 
-![](https://media-protected.taiga.io/attachments/0/6/4/3/05e4f1fdc5d67b28e5ed8f91d15760238207c732a650da7fd5c9a781c166/git-flow.png?token=Zkiz3g%3AWoFmqLO6VpQHoEgxDzClzf9VKYkDyCNkO0TEGn5nrqhVAQuESOmJV33YRYyej7Qepuq88jhkUsHFGo9OWXTs3g#_taiga-refresh=wikipage:2807012)
+![](https://media-protected.taiga.io/attachments/7/6/9/a/b6a019b0e7d3b2d611639bcea50819a95968b5e088c262853275e791b519/git-flow.png?token=ZkrtdQ%3AC96HcC3wTJq7g0s_H0qffTTetYMoN-o7xSk66rrd5A7cc-udGMbNuX1vI0f7XBa_kLjK9OTUSBClZiNOOa2DPg#_taiga-refresh=wikipage:2812640)
 
 Our Git Flow strategy ensures a smooth and organized development process, facilitating collaboration and efficient feature integration. Here is a detailed overview of our Git Flow:
 
