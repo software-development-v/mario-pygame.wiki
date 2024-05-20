@@ -120,7 +120,7 @@ We use the following tools to ensure code quality and run tests:
 * **Black** for code formatting
 * **isort** for import sorting
 
-## Pull Request Process
+### Pull Request Process
 
 When you are ready to submit your changes, follow these steps:
 
