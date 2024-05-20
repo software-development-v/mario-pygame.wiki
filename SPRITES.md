@@ -14,6 +14,19 @@ Palette:
 - ![#ffb34f](https://via.placeholder.com/15/ffb34f/000000?text=+) Light Orange (#ffb34f)
 - ![#ba6a00](https://via.placeholder.com/15/ba6a00/000000?text=+) Burnt Orange (#ba6a00)
 
+### El "Hijita" Mamani
+
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/8/8/4/1a9ee4d2fc3c11c9ec7ca4ade23cefdc83c01a2050a5939d359a4b7423fe/el-hijita-mamani-lvl-1.png?token=Zkq8cg%3Ak6Z9XjhgXsMQX8Y7gjSgm0wLcE_D8csetecIxHcinZylOD2RMKb6_ScaV0g6nrxohM-zkH9z_jyI4iOR96W0LA#_taiga-refresh=wikipage:2809793) 
+
+Palette:
+- ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#db8903](https://via.placeholder.com/15/db8903/000000?text=+) Orange-Brown (#db8903)
+- ![#ffbf00](https://via.placeholder.com/15/ffbf00/000000?text=+) Amber (#ffbf00)
+- ![#3bb800](https://via.placeholder.com/15/3bb800/000000?text=+) Bright Green (#3bb800)
+- ![#6b07b2](https://via.placeholder.com/15/6b07b2/000000?text=+) Deep Purple (#6b07b2)
+- ![#7a4c00](https://via.placeholder.com/15/7a4c00/000000?text=+) Brown (#7a4c00)
+
 ## Players - Level 2
 Size: 32x32 pixels
 
@@ -27,3 +40,17 @@ Palette:
 - ![#d9b59c](https://via.placeholder.com/15/d9b59c/000000?text=+) Rosy Beige (#d9b59c)
 - ![#ffb34f](https://via.placeholder.com/15/ffb34f/000000?text=+) Light Orange (#ffb34f)
 - ![#ba6a00](https://via.placeholder.com/15/ba6a00/000000?text=+) Burnt Orange (#ba6a00)
+
+### El "Hijita" Mamani
+
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/e/c/e/409f58ed61d48099e41da6f1d96a293b58d3e1d1bfe0561e49de7a6e7392/el-hijita-mamani-lvl-2.png?token=Zkq9iQ%3A1iTMVUIUlYWBYhWeSnoKUdc2SKakNWSDQYeHzAF1tulDoTv1OpW3qZrXzjRGLaC7rf6JJEI8YRZQlbeYHpdMBw#_taiga-refresh=wikipage:2809796)
+
+Palette:
+- ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#db8903](https://via.placeholder.com/15/db8903/000000?text=+) Orange-Brown (#db8903)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#ffbf00](https://via.placeholder.com/15/ffbf00/000000?text=+) Amber (#ffbf00)
+- ![#3bb800](https://via.placeholder.com/15/3bb800/000000?text=+) Bright Green (#3bb800)
+- ![#6b07b2](https://via.placeholder.com/15/6b07b2/000000?text=+) Deep Purple (#6b07b2)
+- ![#7a4c00](https://via.placeholder.com/15/7a4c00/000000?text=+) Brown (#7a4c00)
