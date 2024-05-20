@@ -78,3 +78,17 @@ Palette:
 - ![#b60000](https://via.placeholder.com/15/b60000/000000?text=+) Crimson (#b60000)
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#454545](https://via.placeholder.com/15/454545/000000?text=+) Dark Gray (#454545)
+
+# Enemies
+
+## Evoomba
+
+![Evoomba](https://media-protected.taiga.io/attachments/c/d/8/1/8fa8c71d803da3eb22c652d9b481aca1464494d56ca22f4fd059ef260001/evoomba.png?token=ZkrDyA%3AnkkUfiqg3CaPoR1smwgPZ6gTv_v5OXsAcQfD1KCI2Z73X8cSYy_gYyk2My06JE2pb4TIUTIRuSWCewWE3jzHOg#_taiga-refresh=wikipage:2809847)
+
+Palette:
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#343434](https://via.placeholder.com/15/343434/000000?text=+) Dark Charcoal (#343434)
+- ![#b20000](https://via.placeholder.com/15/b20000/000000?text=+) Dark Red (#b20000)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#222222](https://via.placeholder.com/15/222222/000000?text=+) Very Dark Gray (#222222)
+- ![#805138](https://via.placeholder.com/15/805138/000000?text=+) Medium Brown (#805138)
