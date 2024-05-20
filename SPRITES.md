@@ -98,6 +98,8 @@ Palette:
 
 ## Coca Plant
 
+Size: 16x16 pixels
+
 ![Coca Plant](https://media-protected.taiga.io/attachments/7/b/3/0/e850041752de06edf1d471ee28a2ed49e6fb28a79d474152e3ce9c740ec9/coca-plant.gif?token=Zktv9w%3A_9w6VDtQtuWoNqx8ZLZbXCkfnNICLQlHRVHo7L3v4FMYVIbHdpGu4vdma0aq9EHj87ZDrTUuVeMyqVMMYNyKkg#_taiga-refresh=wikipage:2827310)
 
 Palette:
