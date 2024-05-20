@@ -73,6 +73,10 @@ Our team decided to use 'Pocker Planning' for the estimation of effort for each 
 * Every friday from 8 pm start the sprint code freeze
 * From the time each programmer is assigned a ticket his ticket estimate time runs
 
+### Team Stand-Ups
+
+[Link](https://miro.com/app/board/uXjVNwrI7_g=/?share_link_id=414180887138)
+
 ### Conventions
 
 #### Commit Convention
