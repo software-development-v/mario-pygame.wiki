@@ -21,4 +21,14 @@ Implement the classic Mario Bros game respecting the basic features and adding o
 
 Operating systems: Windows 10 / 11 Ubuntu 22.04 / 23.04
 
-Controls: PlayStation console control
+Controls: PlayStation DualShock 4 console control
+
+Resolution: 1024*768 & 1920x1080
+
+Minimum Requirements:
+
+- Processor: 2 GHz dual-core or better
+- RAM: 4 GB or more
+- Disk space: At least 1 GB free. 
+- Graphics card: DirectX 9 or later with a WDDM 1.0 driver and graphics capable of 1024x768 resolution.
+- Display: Minimum resolution of 1024x768.
