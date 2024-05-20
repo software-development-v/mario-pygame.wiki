@@ -80,6 +80,7 @@ Palette:
 - ![#454545](https://via.placeholder.com/15/454545/000000?text=+) Dark Gray (#454545)
 
 # Enemies
+Size: 16x16 pixels
 
 ## Evoomba
 
