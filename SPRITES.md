@@ -7,7 +7,13 @@ Size: 16x16 pixels
 
 ### El "Pariente" Foianini
 
+> Default
+
 ![El Pariente Foianini](https://media-protected.taiga.io/attachments/8/d/5/7/98de97db5f01200fbd77edced98f42bb1de74c65addb8231110b59950fed/el-pariente-foianini-lvl-1.png?token=Zkq4Fg%3Az6vO3dA4obQMw_ICPjphBDyAWQHrpeL5Iqnv5Uqic8wmth8Pa1aaGUJ1hPP0iuirmOnvXI_oMy869QTyDxbnHQ#_taiga-refresh=wikipage:2809754)
+
+> Walking
+
+![El Pariente Foianini LVL 1 Walking](https://media-protected.taiga.io/attachments/3/c/e/4/ec9a8defd49ae749e08f8794ef579b652ff68a57050d833b56d633a8b032/el-pariente-foianini-lvl-1-walking.gif?token=ZkvrRg%3AoOeqZOIrYhfWbAEWhmXbZ7CdLqWcYA6RHBblygKwwA0qVC5McUSddZGVwKiAG6WcXuU_5K2UgZDBQbsGs4cC9g#_taiga-refresh=wikipage:2830108)
 
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
