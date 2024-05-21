@@ -36,6 +36,10 @@ Palette:
 
 ![El Hijita Mamani Walking](https://media-protected.taiga.io/attachments/4/3/3/0/41e1db8b399348c5c316fbe0f0cdd958c67d2595a4b3e6a61c9d80e22829/el-hijita-mamani-lvl-1-walking.gif?token=Zk0DZQ%3AMJScrE2ivZHYEH16Buyu23uaD4piDWa2dBwdk1S_TC-dd8loaM3T1cor2qx3Sn3MAyV4274e3NEv1qme-kmWcQ#_taiga-refresh=wikipage:2863147)
 
+> Jumping
+
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/6/7/d/a/1f8333c4b536e95452b2f52486f112910812a5cde697d5e614063c12f53b/el-hijita-mamani-lvl-1-jumping.png?token=Zk0MMg%3A78REHc79V4hUfKOQ_Ql5S3nTHXA78uWzr9x0FDpEaSi5gkdkTEffUtlqL465ErcAGjKyAKp1H8nhRQLACx3nSA#_taiga-refresh=wikipage:2863214)
+
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
