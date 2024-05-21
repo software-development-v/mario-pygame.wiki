@@ -2,6 +2,9 @@
 
 ![whatsapp-image-2024-05-18-at-071746_bfe05303](https://github.com/software-development-v/mario-pygame/assets/135620350/b46f9e13-14a5-40a5-8fd6-189ef7dfd1d6)
 
+### Link to Diagram
+[Link](https://drive.google.com/file/d/1dQ-iQxa1u8PQ1M5YM4yyjGI1A4xD7HML/view)
+
 ### The Three Layers
 
 When developing an application, I like the three-layer approach. Domain, Application and Infrastructure. It's the first thing I write when I start a project....
