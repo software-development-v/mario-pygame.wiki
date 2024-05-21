@@ -43,7 +43,13 @@ Palette:
 
 ### El "Cumpa" Mendez
 
+> Default
+
 ![El Cumpa Mendez](https://media-protected.taiga.io/attachments/f/d/4/6/3a6145c8d1f10f5005f72185cf365a34e2dc6f47c43c015177badbfc0e28/el-cumpa-mendez-lvl-1.png?token=Zkq-Uw%3A-ZIbHMQwWtSu-np48iNCwnBMx74OwXtshcCU4I-dOL8LZtK7PfW5tOuSYp_da5Hx07xnfG4qusTE0PgEtAUTXQ#_taiga-refresh=wikipage:2809797)
+
+> Walking
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/1/a/a/8/3b994dbe05d465f1163eee3c7b2c739fd42e54604eae7d9d9c3d00d4c404/el-cumpa-mendez-lvl-1-walking.gif?token=Zk0F5Q%3AtHRVhNSDgOAJ-fKiy3hEttGR2AXIxdpOembesW0gHKTOy0TZHRx7PUprWL5j0hmfOU1b5bif3fryCyY-vMViqw#_taiga-refresh=wikipage:2863172)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
