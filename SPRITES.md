@@ -19,6 +19,10 @@ Size: 16x16 pixels
 
 ![El Pariente Foianini](https://media-protected.taiga.io/attachments/3/1/f/b/a70205719e17e0cd064d6e7e46dfe681ae17e8b73392fe439138d6690410/el-pariente-foianini-lvl-1-jumping.png?token=Zk0Kxg%3Airl76zJXqXopcijXwyFzIWykSoaJfv3mbc8darvkg39DSCuCH8T9LI01nJsN-1mSr2LTDEQTc3OkTj5Av5xgeA#_taiga-refresh=wikipage:2863210)
 
+> Dying
+
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/2/3/5/1/686afcff0f4b92641012dfebc119190c34aebd82e256da970362116f1355/el-pariente-foianini-lvl-1-dying.png?token=Zk0SWA%3AWuT9L85M5PM251g2HE6GBvMLj-LJORBy_Og3FWbQ_ZzmldjddnbLwoqZ0CJXX6EmIE38C9SYxwClqTnR0Qs-Jw#_taiga-refresh=wikipage:2863246)
+
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#26ff00](https://via.placeholder.com/15/26ff00/000000?text=+) Electric Green (#26ff00)
@@ -39,6 +43,10 @@ Palette:
 > Jumping
 
 ![El Hijita Mamani](https://media-protected.taiga.io/attachments/6/7/d/a/1f8333c4b536e95452b2f52486f112910812a5cde697d5e614063c12f53b/el-hijita-mamani-lvl-1-jumping.png?token=Zk0MMg%3A78REHc79V4hUfKOQ_Ql5S3nTHXA78uWzr9x0FDpEaSi5gkdkTEffUtlqL465ErcAGjKyAKp1H8nhRQLACx3nSA#_taiga-refresh=wikipage:2863214)
+
+> Dying
+
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/e/2/e/6/486fcfb197c3d4e2c2f41e56235f7f29557e871ce4e6168d408a8dfc91b9/el-hijita-mamani-lvl-1-dying.png?token=Zk0SVw%3AYsxV2Q0C6RMSp2OU1HZdlxkc18fIkYeSvLz8wAnfy20Cy8LxSs7Uy76-_xVlPCr5mj4uehfNjozPYPfLbOdNiQ#_taiga-refresh=wikipage:2863245)
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
@@ -62,6 +70,10 @@ Palette:
 > Jumping
 
 ![El Cumpa Mendez](https://media-protected.taiga.io/attachments/2/3/4/1/23b3af442aedcd8857a54fafeb4ff79600fdfb50c33d34667c97f52ff8b4/el-cumpa-mendez-lvl-1-jumping.png?token=Zk0NdQ%3AedIHVVUmDBEkYP8xEduJqS6Cqh9qb9zWprik-hyjrFkg6J1lZeJyrNckKS31uDsyT0M_PsgETR96P5DB3Qkydw#_taiga-refresh=wikipage:2863219)
+
+> Dying
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/c/0/6/f/879ec17b52f2296fc868c686f9b2e71a4998c8c03f4079f0e28f117fd33d/el-cumpa-mendez-lvl-1-dying.png?token=Zk0SVw%3A1flxb09yBxeBQpNIC0G1eVXm33cievu4DoW5NncaS-Y86HIV-oVeAtelAstQuY1h0rbNyZiORGVDLRtrDWYNBg#_taiga-refresh=wikipage:2863244)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
