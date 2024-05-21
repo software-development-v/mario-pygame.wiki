@@ -15,6 +15,10 @@ Size: 16x16 pixels
 
 ![El Pariente Foianini LVL 1 Walking](https://media-protected.taiga.io/attachments/3/c/e/4/ec9a8defd49ae749e08f8794ef579b652ff68a57050d833b56d633a8b032/el-pariente-foianini-lvl-1-walking.gif?token=ZkvrRg%3AoOeqZOIrYhfWbAEWhmXbZ7CdLqWcYA6RHBblygKwwA0qVC5McUSddZGVwKiAG6WcXuU_5K2UgZDBQbsGs4cC9g#_taiga-refresh=wikipage:2830108)
 
+> Jumping
+
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/3/1/f/b/a70205719e17e0cd064d6e7e46dfe681ae17e8b73392fe439138d6690410/el-pariente-foianini-lvl-1-jumping.png?token=Zk0Kxg%3Airl76zJXqXopcijXwyFzIWykSoaJfv3mbc8darvkg39DSCuCH8T9LI01nJsN-1mSr2LTDEQTc3OkTj5Av5xgeA#_taiga-refresh=wikipage:2863210)
+
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#26ff00](https://via.placeholder.com/15/26ff00/000000?text=+) Electric Green (#26ff00)
