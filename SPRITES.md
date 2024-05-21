@@ -59,6 +59,10 @@ Palette:
 
 ![El Cumpa Mendez](https://media-protected.taiga.io/attachments/1/a/a/8/3b994dbe05d465f1163eee3c7b2c739fd42e54604eae7d9d9c3d00d4c404/el-cumpa-mendez-lvl-1-walking.gif?token=Zk0F5Q%3AtHRVhNSDgOAJ-fKiy3hEttGR2AXIxdpOembesW0gHKTOy0TZHRx7PUprWL5j0hmfOU1b5bif3fryCyY-vMViqw#_taiga-refresh=wikipage:2863172)
 
+> Jumping
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/2/3/4/1/23b3af442aedcd8857a54fafeb4ff79600fdfb50c33d34667c97f52ff8b4/el-cumpa-mendez-lvl-1-jumping.png?token=Zk0NdQ%3AedIHVVUmDBEkYP8xEduJqS6Cqh9qb9zWprik-hyjrFkg6J1lZeJyrNckKS31uDsyT0M_PsgETR96P5DB3Qkydw#_taiga-refresh=wikipage:2863219)
+
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
 - ![#d9b59c](https://via.placeholder.com/15/d9b59c/000000?text=+) Rosy Beige (#d9b59c)
