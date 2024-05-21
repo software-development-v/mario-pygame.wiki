@@ -24,7 +24,13 @@ Palette:
 
 ### El "Hijita" Mamani
 
+> Default
+
 ![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/8/8/4/1a9ee4d2fc3c11c9ec7ca4ade23cefdc83c01a2050a5939d359a4b7423fe/el-hijita-mamani-lvl-1.png?token=Zkq8cg%3Ak6Z9XjhgXsMQX8Y7gjSgm0wLcE_D8csetecIxHcinZylOD2RMKb6_ScaV0g6nrxohM-zkH9z_jyI4iOR96W0LA#_taiga-refresh=wikipage:2809793) 
+
+> Walking
+
+![El Hijita Mamani Walking](https://media-protected.taiga.io/attachments/4/3/3/0/41e1db8b399348c5c316fbe0f0cdd958c67d2595a4b3e6a61c9d80e22829/el-hijita-mamani-lvl-1-walking.gif?token=Zk0DZQ%3AMJScrE2ivZHYEH16Buyu23uaD4piDWa2dBwdk1S_TC-dd8loaM3T1cor2qx3Sn3MAyV4274e3NEv1qme-kmWcQ#_taiga-refresh=wikipage:2863147)
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
