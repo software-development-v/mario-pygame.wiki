@@ -1,6 +1,6 @@
 ### Architecture
 
-![Texto alternativo](https://www.facebook.com/photo/?fbid=1976606946075816&set=a.159556277780901&__cft__[0]=AZWGIr5aDz-Irr-e85nJpQ1ijZbj5CA-aYC1nwlzbhrHyITaFS6cDCCsC69DyAm9ZKdwyPtkz3yxxRJJvpBtVwHxf9pkW7TMkC4PbNTFOBzNrA&__tn__=EH-R)
+![Texto alternativo](https://scontent.flpb1-2.fna.fbcdn.net/v/t39.30808-6/438118244_1976606942742483_1761838737622224591_n.jpg?stp=dst-jpg_p180x540&_nc_cat=102&ccb=1-7&_nc_sid=5f2048&_nc_ohc=ghHAG9kNRn8Q7kNvgEUiZFk&_nc_ht=scontent.flpb1-2.fna&oh=00_AYAM4goUx8L4hqRwcYwM3_eVAW24KW4uYykW-Bv6NpvI5Q&oe=6653EA84)
 
 ### Link to Diagram
 [Link](https://drive.google.com/file/d/1dQ-iQxa1u8PQ1M5YM4yyjGI1A4xD7HML/view)
