@@ -1,6 +1,6 @@
 ### Architecture
 
-![Texto alternativo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpixabay.com%2Fes%2Fimages%2Fsearch%2Fimagen%2F&psig=AOvVaw24XRLG0XvlRt2GYNV24kF2&ust=1716454895376000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPiw5fTyoIYDFQAAAAAdAAAAABAE)
+![Texto alternativo](https://cdn.pixabay.com/photo/2024/02/26/19/39/monochrome-image-8598798_640.jpg)
 
 ### Link to Diagram
 [Link](https://drive.google.com/file/d/1dQ-iQxa1u8PQ1M5YM4yyjGI1A4xD7HML/view)
