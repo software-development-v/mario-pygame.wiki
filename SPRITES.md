@@ -123,6 +123,8 @@ Palette:
 
 > Walking
 
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/e/c/8/56718696a7dae5955b74b7a026a7bbddf6af2cf341bfbc3e410991479ad8/el-hijita-mamani-lvl-2-walking.gif?token=Zk5igQ%3ABDk-VlzV-QmgMErgtDFsN79NtT3nUFtmTOy6nnEnWLFQREptUHtUyvh0UQPd07LoEZNUMM32RTi2x3Gay9Pq3w#_taiga-refresh=wikipage:2870978)
+
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
