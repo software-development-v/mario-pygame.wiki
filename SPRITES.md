@@ -100,7 +100,13 @@ Size: 32x32 pixels
 
 ### El "Pariente" Foianini
 
+> Default
+
 ![El Pariente Foianini](https://media-protected.taiga.io/attachments/a/5/2/9/d6f890d74ca64da7f8924a39ec0da67728cf4066e148a28453b659fa24e9/el-pariente-foianini-lvl-2.png?token=Zkq68A%3A7HmfZHokoLbq6MLxUEbhDiMC0a8Q2kxPOFW06swWmN28iMPQu6QVOJa8Nuu0bAg4GDTedq1cctykDJSDYYEfIw#_taiga-refresh=wikipage:2809784)
+
+> Walking
+
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/2/c/c/9/51613a5dcea2624076c7b673d954bff0e9616b3a855a8a7213363a841834/el-pariente-foianini-lvl-2-walkingg.gif?token=Zk5auQ%3AygDlYaPIczXlS5755UkZJlDFa7q-3OuulGw4GsWuVp47SKWXsb2R-Vs_peglzdt_rb9Uj99_bzQY5zpOFEhklA#_taiga-refresh=wikipage:2870779)
 
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
@@ -111,7 +117,11 @@ Palette:
 
 ### El "Hijita" Mamani
 
+> Default
+
 ![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/e/c/e/409f58ed61d48099e41da6f1d96a293b58d3e1d1bfe0561e49de7a6e7392/el-hijita-mamani-lvl-2.png?token=Zkq9iQ%3A1iTMVUIUlYWBYhWeSnoKUdc2SKakNWSDQYeHzAF1tulDoTv1OpW3qZrXzjRGLaC7rf6JJEI8YRZQlbeYHpdMBw#_taiga-refresh=wikipage:2809796)
+
+> Walking
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
@@ -125,7 +135,13 @@ Palette:
 
 ### El "Cumpa" Mendez
 
+> Default
+
 ![El Cumpa Mendez](https://media-protected.taiga.io/attachments/e/3/e/9/ead8885a7dc474647c7985895b4d822d9b17b3d91f3d8b53aef88347cfe6/el-cumpa-mendez-lvl-2.png?token=Zkq_Jw%3APqB0VZgIUY1Ez7tMokJhRQtheKgWMfr3CGVOnZqHarASNvShvX3hxh2u38Pj2nHRMd-kJ8HFVu9T-QE098zEQQ#_taiga-refresh=wikipage:2809804)
+
+> Walking
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/8/e/6/b/eaefd0a0b065944663ac90851df1c4c7350d58ce54e47697f4f04862d003/el-cumpa-mendez-lvl-2-walking.gif?token=Zk5e4A%3ApakCTb9RquRYMGd7AL2v5umBs7ewLOOM9IZCJrrxtQh3nXZLLVpnMRGaqtaB8IapucpF-ef2ct7Nqt3P9qN6zQ#_taiga-refresh=wikipage:2870789)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
