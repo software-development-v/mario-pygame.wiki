@@ -1,6 +1,6 @@
 ### Architecture
 
-![whatsapp-image-2024-05-18-at-071746_bfe05303](https://github.com/software-development-v/mario-pygame/assets/135620350/b46f9e13-14a5-40a5-8fd6-189ef7dfd1d6)
+![Texto alternativo](https://www.google.com/url?sa=i&url=https%3A%2F%2Fpixabay.com%2Fes%2Fimages%2Fsearch%2Fimagen%2F&psig=AOvVaw24XRLG0XvlRt2GYNV24kF2&ust=1716454895376000&source=images&cd=vfe&opi=89978449&ved=0CBIQjRxqFwoTCPiw5fTyoIYDFQAAAAAdAAAAABAE)
 
 ### Link to Diagram
 [Link](https://drive.google.com/file/d/1dQ-iQxa1u8PQ1M5YM4yyjGI1A4xD7HML/view)
