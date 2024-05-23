@@ -27,6 +27,10 @@ Size: 16x16 pixels
 
 ![El Pariente Foianini](https://media-protected.taiga.io/attachments/4/a/9/a/280a587b2a40c09721f27fe080e81862bcb031d885ea4f91c1362e53272f/el-pariente-foianini-lvl-1-braking.png?token=Zk0apg%3ArQl7pd8Cb06J0G3lofMbxTFfmAVkTxFGI-nm3J0xk-CUVKh3tAhA4giHarcS6541oTEObsSJwnlYdIQsv_fzWg#_taiga-refresh=wikipage:2863392)
 
+> Tabling
+
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/b/8/a/4/e84ed8e98ca41e8b2898911fe7199cd5fa3936e26ae386e2f14b4e9c9027/el-pariente-foianini-lvl-1-tabling.gif?token=Zk9iww%3AhwjhRSNdJS5YkdywwSs3tOesDYbfSs01tdP4NRjE_BikKVRwx3qVExiKFI03j9p9426EYdH0dK7L3C-z7VIZ2g#_taiga-refresh=wikipage:2875441)
+
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#26ff00](https://via.placeholder.com/15/26ff00/000000?text=+) Electric Green (#26ff00)
@@ -55,6 +59,10 @@ Palette:
 > Braking
 
 ![El Hijita Mamani](https://media-protected.taiga.io/attachments/a/d/f/b/a6ee1683fb8ed4f7dddbae1f1340477ca59967ccd05a8860d747bb186c3b/el-hijita-mamani-lvl-1-braking.png?token=Zk0apg%3AaTHaoMpK3gG1buMFm5YjSg97yUD0Ygdqc0M6qIZ6al1AO9gKGPKbrI2qXkmV-uc-9gnwQIe803ZI0w3rqYmgGg#_taiga-refresh=wikipage:2863393)
+
+> Tabling
+
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/f/3/2/b5191b992faabf7fcfd4610a17ee952900da67cf76dc1fed8b3738b1708d/el-hijita-mamani-lvl-1-tabling.gif?token=Zk9iwg%3ALiMlmG5NP_W-kZoXrLWEEJVG6YFOmqud18sCYrqeMeoUD7ljIK3kBDefQpjiDycuiiTj4pJEnqeEZiBx4Uh8LA#_taiga-refresh=wikipage:2875439)
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
@@ -86,6 +94,10 @@ Palette:
 > Braking
 
 ![El Cumpa Mendez](https://media-protected.taiga.io/attachments/3/e/a/2/921d06de653663ecf51c879d2cd935abe96e2d182fdb37f14fb54f89d824/el-cumpa-mendez-lvl-1-braking.png?token=Zk0apg%3AnxdzNJIMC9RHThysV7iJ-OxyvhqcTiykn2cEw6jktqXUT2V9ukcY1UipZdEyOdgrI5wcF0pJYqkB49R4v_j1fw#_taiga-refresh=wikipage:2863391)
+
+> Tabling
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/3/6/7/7/7755f3673e0566b0300bcc55a9a3879263e724e49763f1aa613fb7312aa6/el-cumpa-mendez-lvl-1-tabling.gif?token=Zk9iww%3AD3ucenIZd9iV5X4Gr8MgR-YLpZHWC6khzctBfpI4PPX5-Mp7yg5ypq8JqKpXyspMtLtcFycoFCcDquWqxblzGw#_taiga-refresh=wikipage:2875440)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
