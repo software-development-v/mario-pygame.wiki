@@ -112,6 +112,10 @@ Size: 32x32 pixels
 
 ![El Pariente Foianini](https://media-protected.taiga.io/attachments/4/f/9/8/3264bba44bb40602db47646dd6ab732ed9abf3e9a26c1fe229cb0adfaa21/el-pariente-foianini-lvl-2-jumping.png?token=Zk7Dlw%3AGqHabTNSEvHdpaa1Wbq6tkNUrSRvqgA5hdSduXH91PDBfLZwInwuNAW_i-GO-s7LBB5XT8V3bEvugiqUb7di8A#_taiga-refresh=wikipage:2872174)
 
+> Ducking
+
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/f/d/d/f/98050cd00a8c2e8bd15703570bc9d18f36c555977fb7ea32851d8f698edf/el-pariente-foianini-lvl-2-ducking.png?token=Zk9EVg%3AvWPs10ZPkaRkN63bope87D_XNIXpBBxs3_59oXfDZYCA1eiIm2G3qqDcpC06zKfgC7804scfYRvgk-jeIxYwHQ#_taiga-refresh=wikipage:2874944)
+
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#26ff00](https://via.placeholder.com/15/26ff00/000000?text=+) Electric Green (#26ff00)
@@ -132,6 +136,10 @@ Palette:
 > Jumping
 
 ![El Hijita Mamani](https://media-protected.taiga.io/attachments/6/4/f/8/79fd34e2920d2ee9415f853a2bad3a1bc4fcc5ef73e07070d5986734accc/el-hijita-mamani-lvl-2-jumping.png?token=Zk7Dlw%3A0P-uFgzc5n1NZfcIbK77C5k0U_Pihk8TDI2yBsRmRJzq4AEiugAsRk8Eji7WjPq2h1VecA8eLgCifjL_r4zxxg#_taiga-refresh=wikipage:2872173)
+
+> Ducking
+
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/d/3/0/1431c47b28b73a55a741fdced81082827c2068d6821b566b1d8361fbb4e6/el-hijita-mamani-lvl-2-ducking.png?token=Zk9EVQ%3AOZNiE_NWHw97xraYzXZavMl3VFrKr-xZMFwT52ULV-3QBc0QbENI865hT7LZjDTmJ6bthAup38uLBV0BzZSBSg#_taiga-refresh=wikipage:2874942)
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
@@ -156,6 +164,10 @@ Palette:
 > Jumping
 
 ![El Cumpa Mendez](https://media-protected.taiga.io/attachments/3/8/c/7/4e581e7d03c97219a671577e6226aeb836751f8104fd0f994b8d7f8ab456/el-cumpa-mendez-lvl-2-jumping.png?token=Zk7DmA%3AS2SflBoaZE-Pf7L2VXqmCYjh4s94UOD5VSJX9yiuvNdVnAzpEmqJ56lewV6Bx-7LT9amgwOpABWXfTIguwJWKw#_taiga-refresh=wikipage:2872175)
+
+> Ducking
+
+![El Cumpa Mendez](https://media-protected.taiga.io/attachments/a/9/a/d/d1c2f11f78802255aecd29912fd737ccdd6a4a31612d30e8bb0f3100c27d/el-cumpa-mendez-lvl-2-ducking.png?token=Zk9EVg%3A-R3hIhzwNjX8042WHsFY5jSX8--Pu5AKBH0J9vjI_6g-TGdoe3_O66edbQVERsoyJ606MfYA-aviJzx5GhfVlQ#_taiga-refresh=wikipage:2874943)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
