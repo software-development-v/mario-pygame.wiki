@@ -279,3 +279,10 @@ Palette:
 - ![#ff4f00](https://via.placeholder.com/15/ff4f00/000000?text=+) Orange (#ff4f00)
 - ![#ff7f45](https://via.placeholder.com/15/ff7f45/000000?text=+) Coral (#ff7f45)
 - ![#f4692b](https://via.placeholder.com/15/f4692b/000000?text=+) Pumpkin (#f4692b)
+
+# Background
+
+## Cloud
+
+Size: 420x180 pixels
+
