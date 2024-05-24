@@ -251,6 +251,14 @@ Size: 24x16 pixels
 
 ![Valvoopa](https://media-protected.taiga.io/attachments/b/f/8/d/098a66cf9acd385e69f60c15a919c8119191f399e9cfeb02d4308d78c9e2/valvoopa-walking.gif?token=ZlCgiQ%3AxzwNokDBzKt-DhFpghkAQvul4B0alx6_Yx5h4WYNo0HdaW44wfN0_vowCgM_iF6RN7huz0oyhXiUAqfdefVyLA#_taiga-refresh=wikipage:2881980)
 
+> Coming Out
+
+![Valvoopa](https://media-protected.taiga.io/attachments/e/1/4/e/34721257506fe6bdee4d0593de7e24e92f017b05729ee4a1b58a3df253ac/valvoopa-coming-out.gif?token=ZlCllw%3AC9ei8lNSsG1Wk-2OLkSV6cxHJSRanYYc4Tuz3B-434yonf2AIMNc0ai8tIEy5b4prpBQNAfSmrl7J1LTFFmIXg#_taiga-refresh=wikipage:2883865)
+
+> Inside
+
+![Valvoopa](https://media-protected.taiga.io/attachments/6/7/b/9/738d0af529b30728c9d9fd8cb4ff7e0887dffffa2d475f54b24bd92cacf2/valvoopa-inside.png?token=ZlCllw%3AtmuWZylMoWYV_uRsDVSXvV4eVeymqEOwPDMLudN74XCk1nyXCaQ97KneeN_x4IjCABVqzS5rnqq73rGqmGxNzQ#_taiga-refresh=wikipage:2883867)
+
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
