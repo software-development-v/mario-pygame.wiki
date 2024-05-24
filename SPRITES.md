@@ -311,3 +311,16 @@ Palette:
 - ![#ff4f00](https://via.placeholder.com/15/ff4f00/000000?text=+) Orange (#ff4f00)
 - ![#ff7f45](https://via.placeholder.com/15/ff7f45/000000?text=+) Coral (#ff7f45)
 - ![#f4692b](https://via.placeholder.com/15/f4692b/000000?text=+) Pumpkin (#f4692b)
+
+## Coin
+
+Size: 16x9 pixels
+
+![Coin](https://media-protected.taiga.io/attachments/c/8/2/a/32be4324308ed1b575c0b0bff1ef243c02ac0f32ab5c78a311cde38cb5c1/coin-1.gif?token=ZlC5QQ%3AmwOgq5dkRI0XCBS89O9itu_dfy6U9JgY_e--_aSE3cRl6NbkGYYinsfEdXCg4tLtlry0G5wcuEJZkGpLchmDow#_taiga-refresh=wikipage:2891056)
+
+Palette:
+- ![#7a7a7a](https://via.placeholder.com/15/7a7a7a/000000?text=+) Gray (#7a7a7a)
+- ![#a7a7a7](https://via.placeholder.com/15/a7a7a7/000000?text=+) Light Gray (#a7a7a7)
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#8d8d8d](https://via.placeholder.com/15/8d8d8d/000000?text=+) Medium Gray (#8d8d8d)
+- ![#fff9f3](https://via.placeholder.com/15/fff9f3/000000?text=+) Ivory (#fff9f3)
