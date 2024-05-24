@@ -226,6 +226,10 @@ Size: 16x16 pixels
 
 ![Evoomba](https://media-protected.taiga.io/attachments/6/3/2/3/14e17f4f3b03527487dc0926bb1fc33474adf1570e2d1a225c8c938b33e1/evoomba-walking.gif?token=ZlCKcA%3AqYduApH07L2RdqucgcDywSEufd6_qzh0hmHg3s3fcZsrX7GOezaioaKOZSAYoRi2ICLv9_uwd66QCngLNjyWIg#_taiga-refresh=wikipage:2878996)
 
+> Dying
+
+![Evoomba](https://media-protected.taiga.io/attachments/a/a/7/9/f07fc2913f42c1312b0e5f8eb380228626dfe6308c749f12fb4d7599b512/evoomba-dying.png?token=ZlCNkw%3Av5dyFaY_uG2OgXDCYIrsjI6kiscWF2nZU6AKqyuC-YMZ24zuXTsL8Mlo8Sfuwp6R5lwbx0YKQD6rASC9l3wVoA#_taiga-refresh=wikipage:2879041)
+
 Palette:
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
 - ![#343434](https://via.placeholder.com/15/343434/000000?text=+) Dark Charcoal (#343434)
