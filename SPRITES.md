@@ -214,9 +214,10 @@ Palette:
 - ![#454545](https://via.placeholder.com/15/454545/000000?text=+) Dark Gray (#454545)
 
 # Enemies
-Size: 16x16 pixels
 
 ## Evoomba
+
+Size: 16x16 pixels
 
 > Default
 
@@ -237,6 +238,14 @@ Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
 - ![#222222](https://via.placeholder.com/15/222222/000000?text=+) Very Dark Gray (#222222)
 - ![#805138](https://via.placeholder.com/15/805138/000000?text=+) Medium Brown (#805138)
+
+## Valvoopa
+
+Size: 24x16 pixels
+
+> Default
+
+![Valvoopa](https://media-protected.taiga.io/attachments/0/d/b/6/6e8be0938ab1e7d8e449aff6aa0a62a6b5901cb10652191b0c99ba7befcd/valvoopa.png?token=ZlCdyw%3A5udxa1XBnkotuYY8OWRw43mSdqyOVE7rhlmUtT21zebRhrgmdc3EEo7pnXqRgu4egdN1g-ZODp4lEVlin22zFQ#_taiga-refresh=wikipage:2880974)
 
 # Power Ups
 
