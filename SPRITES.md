@@ -218,7 +218,13 @@ Size: 16x16 pixels
 
 ## Evoomba
 
+> Default
+
 ![Evoomba](https://media-protected.taiga.io/attachments/c/d/8/1/8fa8c71d803da3eb22c652d9b481aca1464494d56ca22f4fd059ef260001/evoomba.png?token=ZkrDyA%3AnkkUfiqg3CaPoR1smwgPZ6gTv_v5OXsAcQfD1KCI2Z73X8cSYy_gYyk2My06JE2pb4TIUTIRuSWCewWE3jzHOg#_taiga-refresh=wikipage:2809847)
+
+> Walking
+
+![Evoomba](https://media-protected.taiga.io/attachments/6/3/2/3/14e17f4f3b03527487dc0926bb1fc33474adf1570e2d1a225c8c938b33e1/evoomba-walking.gif?token=ZlCKcA%3AqYduApH07L2RdqucgcDywSEufd6_qzh0hmHg3s3fcZsrX7GOezaioaKOZSAYoRi2ICLv9_uwd66QCngLNjyWIg#_taiga-refresh=wikipage:2878996)
 
 Palette:
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
