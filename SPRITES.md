@@ -251,6 +251,17 @@ Size: 24x16 pixels
 
 ![Valvoopa](https://media-protected.taiga.io/attachments/b/f/8/d/098a66cf9acd385e69f60c15a919c8119191f399e9cfeb02d4308d78c9e2/valvoopa-walking.gif?token=ZlCgiQ%3AxzwNokDBzKt-DhFpghkAQvul4B0alx6_Yx5h4WYNo0HdaW44wfN0_vowCgM_iF6RN7huz0oyhXiUAqfdefVyLA#_taiga-refresh=wikipage:2881980)
 
+Palette:
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#ec0000](https://via.placeholder.com/15/ec0000/000000?text=+) Red (#ec0000)
+- ![#252525](https://via.placeholder.com/15/252525/000000?text=+) Dark Gray (#252525)
+- ![#8d4a00](https://via.placeholder.com/15/8d4a00/000000?text=+) Brown (#8d4a00)
+- ![#ffe100](https://via.placeholder.com/15/ffe100/000000?text=+) Yellow (#ffe100)
+- ![#8ea8c5](https://via.placeholder.com/15/8ea8c5/000000?text=+) Light Blue (#8ea8c5)
+- ![#6a8bae](https://via.placeholder.com/15/6a8bae/000000?text=+) Blue (#6a8bae)
+- ![#e0a3a0](https://via.placeholder.com/15/e0a3a0/000000?text=+) Light Pink (#e0a3a0)
+
 # Power Ups
 
 ## Coca Plant
