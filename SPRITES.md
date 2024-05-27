@@ -292,6 +292,12 @@ Size: 8x8 pixels
 
 ![Pijchuball](https://media-protected.taiga.io/attachments/5/d/8/9/0fa6da0014654e37216208079d64bf2b65ecb7977b30ae0284975b0e2f27/pijchuball-1.gif?token=ZlSQuA%3A6BM_ryfMzze98Tyhrm7hOTc_2p_Jow4t8eMdV2adzK9YwOaSl0jLxb2uQlULF5vDtSTXcwgqyBr2FzYZkPPliA#_taiga-refresh=wikipage:2895880)
 
+> Phase 2
+
+Size: 16x16 pixels
+
+![Pijchuball](https://media-protected.taiga.io/attachments/5/0/b/9/ca1796c744fa751e7648d4423a9d4d53663543042a7339125985be07cc80/pijchuball-2.gif?token=ZlSUyQ%3AWDx0BtJoiSasDQ4MvIQIKS94XQzhdb6qdvihX3xF6ETqdCKwEfBKPgF82q1FXyGK5VWE5ffi5ouBa73fA1qBrg#_taiga-refresh=wikipage:2895947)
+
 Palette:
 - ![#1c7600](https://via.placeholder.com/15/1c7600/000000?text=+) Dark Green (#1c7600)
 - ![#269a02](https://via.placeholder.com/15/269a02/000000?text=+) Medium Green (#269a02)
