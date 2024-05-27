@@ -284,6 +284,20 @@ Palette:
 - ![#428341](https://via.placeholder.com/15/428341/000000?text=+) Green (#428341)
 - ![#6abb69](https://via.placeholder.com/15/6abb69/000000?text=+) Light Green (#6abb69)
 
+## Pijchuball
+
+> Phase 1
+
+Size: 8x8 pixels
+
+![Pijchuball](https://media-protected.taiga.io/attachments/5/d/8/9/0fa6da0014654e37216208079d64bf2b65ecb7977b30ae0284975b0e2f27/pijchuball-1.gif?token=ZlSQuA%3A6BM_ryfMzze98Tyhrm7hOTc_2p_Jow4t8eMdV2adzK9YwOaSl0jLxb2uQlULF5vDtSTXcwgqyBr2FzYZkPPliA#_taiga-refresh=wikipage:2895880)
+
+Palette:
+- ![#1c7600](https://via.placeholder.com/15/1c7600/000000?text=+) Dark Green (#1c7600)
+- ![#269a02](https://via.placeholder.com/15/269a02/000000?text=+) Medium Green (#269a02)
+- ![#228e00](https://via.placeholder.com/15/228e00/000000?text=+) Green (#228e00)
+- ![#27a300](https://via.placeholder.com/15/27a300/000000?text=+) Bright Green (#27a300)
+
 # Blocks
 
 ## MAStery block
