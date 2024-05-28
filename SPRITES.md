@@ -315,6 +315,17 @@ Palette:
 - ![#228e00](https://via.placeholder.com/15/228e00/000000?text=+) Green (#228e00)
 - ![#27a300](https://via.placeholder.com/15/27a300/000000?text=+) Bright Green (#27a300)
 
+## Alcohol Caiman
+
+![Alcohol Caiman](https://media-protected.taiga.io/attachments/6/d/0/1/aabdea26b15838fe22e688487b16014dd6e73f280534be5f2cd8bc3fbfc6/alcohol-caiman.png?token=ZlX5xg%3AZ03UiRm1dH7l8Lmte73disPmR2sAeNH8je19ib_HQzohCMe8817gwa-Mpb5q1iRFtu_4y7cLbrKc0o1oylhd5g#_taiga-refresh=wikipage:2901025)
+
+Palette:
+- ![#b41099](https://via.placeholder.com/15/b41099/000000?text=+) Purple (#b41099)
+- ![#d43d3d](https://via.placeholder.com/15/d43d3d/000000?text=+) Red (#d43d3d)
+- ![#ecc940](https://via.placeholder.com/15/ecc940/000000?text=+) Yellow (#ecc940)
+- ![#1f8500](https://via.placeholder.com/15/1f8500/000000?text=+) Green (#1f8500)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+
 # Blocks
 
 ## MAStery block
