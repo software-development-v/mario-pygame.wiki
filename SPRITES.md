@@ -272,6 +272,17 @@ Palette:
 
 # Power Ups
 
+## Pastel
+
+![pastel](https://media-protected.taiga.io/attachments/5/0/c/d/3c3d596274a244e84179019ef879fc1f3133160c89a9ddd626514c236581/pastel.png?token=ZlXeyQ%3AXibky2TPATOfgoOr5IQZXStMkO_HjuLwrtMVDApwirSjYtqHf4Nvex-JY_RQTKMG3xUiij1hhBbezwHGykETIA#_taiga-refresh=wikipage:2900353)
+
+Palette:
+- ![#d6a155](https://via.placeholder.com/15/d6a155/000000?text=+) Light Brown (#d6a155)
+- ![#ca8b30](https://via.placeholder.com/15/ca8b30/000000?text=+) Dark Gold (#ca8b30)
+- ![#d0933d](https://via.placeholder.com/15/d0933d/000000?text=+) Gold (#d0933d)
+- ![#d39a49](https://via.placeholder.com/15/d39a49/000000?text=+) Tan (#d39a49)
+- ![#cc8c31](https://via.placeholder.com/15/cc8c31/000000?text=+) Bronze (#cc8c31)
+
 ## Coca Plant
 
 Size: 16x16 pixels
