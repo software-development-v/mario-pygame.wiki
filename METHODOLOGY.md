@@ -52,19 +52,16 @@ Our team has decided to adopt the Scrum methodology for our project. Scrum is an
 
 ### Pocker Planing
 
-Nuestro equipo decidió utilizar 'Pocker Planning' para la estimación del esfuerzo de cada ticket dentro del 'Sprint Planning' segun los numerode de la progresión de Fibonacci - `1, 2, 3, 5, 8, 13`
+Our team decided to use 'Pocker Planning' to estimate the effort of each ticket within the 'Sprint Planning' according to the numbers of the Fibonacci progression - `1, 2, 3, 5, 8, 13`.
 
 ### Team Rules
 
-* Raise a flag at least 5 hours in advance and with a visible and tangible intent.
 * No absenteeism or arriving 20 minutes late to class without an excuse will be one absence, 5 absences will be a pizza for the team.
-* Each programmer is in charge of selecting the ticket or tickets to be worked in each sprint, always in order of priority.
+* Each programmer is responsible for selecting the ticket or tickets to be worked in each sprint, always in order of priority.
 * Each user story will have its estimated time of completion.
-* If the programmer takes more than 70 percent of the estimated time for a ticket it should raise a flag.
-* Each ticket status change must be documented in the task comments in taiga.
-* The maximum value for estimating a task is 13 in poker planning.
+* Each ticket status change must be documented in the task comments in the taiga.
 * Do not get ahead of the sprint, everything must start on Mondays at 9 am.
-* Every friday from 8 pm start the sprint code freeze
+* Every Friday from 8 pm start the sprint code freeze
 * From the time each programmer is assigned a ticket his ticket estimate time runs
 
 ### Team Stand-Ups
@@ -75,9 +72,9 @@ Nuestro equipo decidió utilizar 'Pocker Planning' para la estimación del esfue
 
 #### Commit Convention
 
-To ensure a clean and readable commit history, we follow the commit convention described below. To commit your changes husky will run a pre commit hook to help you have the best commit message possible. To see more about the commit convention and the tool used, please visit [https://commitizen-tools.github.io/commitizen.](https://commitizen-tools.github.io/commitizen.)
+To ensure a clean and readable commit history, we follow the commit convention described below. To commit your changes husky will run a pre-commit hook to help you have the best commit message possible. To see more about the commit convention and the tool used, please visit [https://commitizen-tools.github.io/commitizen.](https://commitizen-tools.github.io/commitizen.)
 
-#### Python Convetions
+#### Python Conventions
 
 This document outlines the coding and naming conventions for this project.    
 Please adhere to these guidelines when contributing.
@@ -177,6 +174,10 @@ All pull requests will be evaluated based on the following criteria:
 
 * The pull request should complete the task or feature it is intended to address.
 
+#### 6\. Architecture monitoring
+
+* The pull request should meet all the guidelines set by the previously defined architecture.
+
 By adhering to these guidelines, we ensure that our codebase remains clean, maintainable, and aligned with our project goals and standards.
 
 ### Definition of Ready (DoR)
@@ -249,7 +250,6 @@ The following prefixes are allowed and must be used at the beginning of branch n
 The following branch names are ignored by the convention check and do not need to follow the naming rules:
 
 * **main**
-* **stage**
 * **develop**
 
 #### Length Constraints
@@ -290,16 +290,11 @@ Our Git Flow strategy ensures a smooth and organized development process, facili
 
 **1\. Feature Development:**
 
-* Developers work on their branches and, upon completion, create a pull request (PR) to merge their branch into the \`stage\` branch.
+* Developers work on their branches and, upon completion, create a pull request (PR) to merge their branch into the \`develop\` branch.
 
-**2\. Testing:**
+**2\. Sprint Completion:**
 
-* The \`stage\` branch serves as the integration branch where all features are tested throughout the week.
-* Features and fixes are merged into \`stage\` and undergo thorough testing to ensure stability and functionality.
-
-**3\. Sprint Completion:**
-
-* At the end of each sprint, the \`stage\` branch is merged into the \`main\` branch.
+* At the end of each sprint, the \`develop\` branch is merged into the \`main\` branch.
 * This merge signifies the completion of the sprint and the release of a new version of the application.
 
 #### Release Process
