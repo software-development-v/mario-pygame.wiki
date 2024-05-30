@@ -1,7 +1,10 @@
 # Background 
 
-## Background - Level 1
 Size: 1600 x 900 pixels
+
+## OverWord - dia
+
+Mundo normal de dia, customizacion :cochabamba.
 
 ### sky 
 
@@ -83,5 +86,36 @@ Size: 1600 x 900 pixels
 #### Mario-Cristo
 
 ![cristo](https://github.com/software-development-v/mario-pygame/assets/124217970/dc9b39ef-21e9-4f2a-81c0-93945ebdb9cc)
+
+
+
+## OverWord - Noche
+
+Mundo normal de dia, customizacion :cochabamba.
+
+## Minas - (Tuberias)
+
+UnderWorld , customizacion : las minas de potosi oruro.
+
+## El lago Tititcaca
+
+Mundo acuatico, customizacion : El lago titicaca
+
+## Copas de arboles - dia (Overworld ccon arboles grandes)
+
+Mundo de dia con arboles y puentes, customizacion :chapare - Santa Cruz.
+## Copas de arboles - noche (Overworld ccon arboles grandes)
+
+Mundo de dia con arboles y puentes, customizacion Santa Cruz - amazonas.
+
+## Copas de arboles - metalico (Overworld ccon arboles grandes)
+
+Mundo de dia con arboles y puentes, customizacion : la zona sud de noche.
+
+## Castillo 
+
+Castillo, customizacion : en proceso.Bowzer va ser evo.
+
+
 
 
