@@ -5,5 +5,12 @@ Size: 1600 x 900 pixels
 
 ### sky 
 
-![SKY](https://tree.taiga.io/project/denis-gandel-puro-piton/wiki/bacground-sprites)
+![sky](https://github.com/software-development-v/mario-pygame/assets/124217970/e7b3503e-0b74-488e-b73d-1566b56dcd58)
+
+### Mountain
+
+#### big
+#### big
+#### big
+
 
