@@ -14,7 +14,7 @@ Implement the classic Mario Bros game respecting the basic features and adding o
 
 * Develop the main functionalities of the game maintaining the logic and characteristics of the game.
 * Achieve the support of external peripherals to the computer for the game playability.
-* Achieve an adequate performance and resource management to avoid possible errors in the execution of the game.
+* Achieve adequate performance and resource management to avoid possible errors in the execution of the game.
 * Implement a unique and customized design different from the original one.
 
 ### Scope and Limits
@@ -23,12 +23,12 @@ Operating systems: Windows 10 / 11 Ubuntu 22.04 / 23.04
 
 Controls: PlayStation DualShock 4 console control
 
-Resolution: 1024*768 & 1920x1080
+Resolution: 1600*900
 
 Minimum Requirements:
 
 - Processor: 2 GHz dual-core or better
 - RAM: 4 GB or more
 - Disk space: At least 1 GB free. 
-- Graphics card: DirectX 9 or later with a WDDM 1.0 driver and graphics capable of 1024x768 resolution.
-- Display: Minimum resolution of 1024x768.
+- Graphics card: DirectX 9 or later with a WDDM 1.0 driver and graphics capable of 1600X900 resolution.
+- Display: Minimum resolution of 1600x900.
