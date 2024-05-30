@@ -62,17 +62,20 @@ Size: 1600 x 900 pixels
 
 #### big
 
-![big_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/dd6c5576-99c2-4476-b46b-976a123b3a2e)
+![big_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/3cc5c50e-664f-40a6-8570-4512376605a8)
+
 
 
 #### medium
 
-![medium_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/88cca296-88b0-471f-8ef2-ce2666675a09)
+![medium_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/f60ea335-3565-4f9e-a711-01237b02361b)
+
 
 
 #### small
 
-![small_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/834e2374-c46a-4ffe-8584-b6ebec6d3956)
+![small_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/4738dd25-861c-4a84-a2f1-589cb88dff13)
+
 
 
 ### Decorations
