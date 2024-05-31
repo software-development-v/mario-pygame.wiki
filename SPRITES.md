@@ -386,3 +386,15 @@ Palette:
 - ![#4b4b4b](https://via.placeholder.com/15/4b4b4b/000000?text=+) Charcoal (#4b4b4b)
 - ![#636363](https://via.placeholder.com/15/636363/000000?text=+) Gray (#636363)
 - ![#8b8b8b](https://via.placeholder.com/15/8b8b8b/000000?text=+) Light Gray (#8b8b8b)
+
+## Wall
+
+Size: 16x16 pixels
+
+![Wall](https://media-protected.taiga.io/attachments/d/4/c/f/8a4142967b5681f6ef7eed73c87b63ec22457e4fcd55144f1e6a54ab52cb/wall.png?token=ZlkmaQ%3ArtdVuIsbfpGwkI2ryLUzL1m2LTZS2A97JEvWcYwAyIKfy9Z1QScGczodTMnmCRdTZNHaKRZQ-DpWfjSTqabWQA#_taiga-refresh=wikipage:2912571)
+
+Palette:
+- ![#7a7a7a](https://via.placeholder.com/15/7a7a7a/000000?text=+) Gray (#7a7a7a)
+- ![#818181](https://via.placeholder.com/15/818181/000000?text=+) Medium Gray (#818181)
+- ![#898989](https://via.placeholder.com/15/898989/000000?text=+) Light Gray (#898989)
+- ![#b2b2b2](https://via.placeholder.com/15/b2b2b2/000000?text=+) Silver (#b2b2b2)
