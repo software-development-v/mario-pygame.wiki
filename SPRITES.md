@@ -412,3 +412,22 @@ Palette:
 - ![#818181](https://via.placeholder.com/15/818181/000000?text=+) Medium Gray (#818181)
 - ![#898989](https://via.placeholder.com/15/898989/000000?text=+) Light Gray (#898989)
 - ![#b2b2b2](https://via.placeholder.com/15/b2b2b2/000000?text=+) Silver (#b2b2b2)
+
+## Stand
+
+> Chair
+
+![Stand](https://media-protected.taiga.io/attachments/a/f/3/c/5de856bc2131dc53d6e6be587dfb9274b19af1d03c5faf2d4ac5a98c60ce/stand.png?token=Zlpe2Q%3AY3tGGju8YCLqpwfWgzoSuAayTfuh-X5-62sqjIzUBAmOi2kQHRTHwSGr7ifU6N0MktlDdAFUbHdSbe5exZytVg#_taiga-refresh=wikipage:2924296)
+
+> Support
+
+![Support](https://media-protected.taiga.io/attachments/6/0/c/9/a06c3985f73a5a639185551c1414a5d531f48d5a8c8fabe02ec590752b59/support-stand.png?token=Zlpe2A%3Afnc-WndZe87PP9tPd-M717EqtTFFUVi5SRi9HSrPBLz0w5QJbkZmbi89qSSTUE7mUooa-ml9a4aTlks-zBt_JQ#_taiga-refresh=wikipage:2924295)
+
+![Support](https://media-protected.taiga.io/attachments/1/a/1/5/3b9dde548c1ae0e5f3e4605d1f80aca1a21228fdb6aed87a035b5a838184/support-stand-1.png?token=Zlpe2Q%3AIKGfTwBcnQDvZqjEUEh6PazU3N7i94-pgvEfywmFIX3xYTtGkc-LSVWV6TqmSoqXsS6WNhYg8nQQqLpxQ3ywhA#_taiga-refresh=wikipage:2924297)
+
+![Support](https://media-protected.taiga.io/attachments/6/a/9/3/85f0a2e6d36716a5a8a8fa45e627cc0fe0bfda6d02b8d825f068215eaf9e/stand-support-2.png?token=Zlpe2A%3ASF9wiI6Vn2Nd0LE4HA7N5xSOuh92qPx4XCKCyHWIftTJ2FV3qwl5P3RnrFKDwXqNjam0trBVjh58yyOLArl2Mw#_taiga-refresh=wikipage:2924294)
+
+Palette:
+- ![#838383](https://via.placeholder.com/15/838383/000000?text=+) Gray (#838383)
+- ![#acacac](https://via.placeholder.com/15/acacac/000000?text=+) Light Gray (#acacac)
+- ![#9c9c9c](https://via.placeholder.com/15/9c9c9c/000000?text=+) Gray (#9c9c9c)
