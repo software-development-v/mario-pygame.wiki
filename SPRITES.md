@@ -366,3 +366,15 @@ Palette:
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
 - ![#8d8d8d](https://via.placeholder.com/15/8d8d8d/000000?text=+) Medium Gray (#8d8d8d)
 - ![#fff9f3](https://via.placeholder.com/15/fff9f3/000000?text=+) Ivory (#fff9f3)
+
+## Pipe
+
+### Head
+
+![Pipe Head](https://media-protected.taiga.io/attachments/3/c/9/5/215bb63c9cdad4bd6149c2007b5054680ec10100de61184b0ba25ec9b4ae/pipe-head-horizontal-1.png?token=Zlkcew%3AnQqVpZK6FkFjtj2EUB0h-ZxAoYUlEdsNqQ1IFk4ljUZe-4eB3UZi0Pdb2hh6XmlmzPoPfoEE8EYcgzM2Qc_7bw#_taiga-refresh=wikipage:2912537)
+
+Palette:
+- ![#1e1e1e](https://via.placeholder.com/15/1e1e1e/000000?text=+) Dark Gray (#1e1e1e)
+- ![#4b4b4b](https://via.placeholder.com/15/4b4b4b/000000?text=+) Charcoal (#4b4b4b)
+- ![#636363](https://via.placeholder.com/15/636363/000000?text=+) Gray (#636363)
+- ![#8b8b8b](https://via.placeholder.com/15/8b8b8b/000000?text=+) Light Gray (#8b8b8b)
