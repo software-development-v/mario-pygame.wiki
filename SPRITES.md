@@ -371,7 +371,15 @@ Palette:
 
 ### Head
 
+Size: 40x20 pixels
+
 ![Pipe Head](https://media-protected.taiga.io/attachments/3/c/9/5/215bb63c9cdad4bd6149c2007b5054680ec10100de61184b0ba25ec9b4ae/pipe-head-horizontal-1.png?token=Zlkcew%3AnQqVpZK6FkFjtj2EUB0h-ZxAoYUlEdsNqQ1IFk4ljUZe-4eB3UZi0Pdb2hh6XmlmzPoPfoEE8EYcgzM2Qc_7bw#_taiga-refresh=wikipage:2912537)
+
+### Body
+
+Size: 38x20pixels
+
+![Pipe Body](https://media-protected.taiga.io/attachments/e/9/c/f/e1d59705f09f1761296ba92a75a99ff8e21f139e4c198a380206d15c8dfc/pipe-body-1.png?token=Zlke7A%3Au-bEHuOrAywohb_CbZYSAjy_YQH2NLajy4EiSUQ8cNCmdYA7e4_Asccl2Vp9ZwpgHo83sxVYn9q-UPTN3e9CmQ#_taiga-refresh=wikipage:2912549)
 
 Palette:
 - ![#1e1e1e](https://via.placeholder.com/15/1e1e1e/000000?text=+) Dark Gray (#1e1e1e)
