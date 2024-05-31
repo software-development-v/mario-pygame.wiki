@@ -431,3 +431,23 @@ Palette:
 - ![#838383](https://via.placeholder.com/15/838383/000000?text=+) Gray (#838383)
 - ![#acacac](https://via.placeholder.com/15/acacac/000000?text=+) Light Gray (#acacac)
 - ![#9c9c9c](https://via.placeholder.com/15/9c9c9c/000000?text=+) Gray (#9c9c9c)
+
+## Flag pipe
+
+![Flag pipe](https://media-protected.taiga.io/attachments/6/4/8/9/b26edb6821c4cff238a4677364315dae60d85df82698986c15bde7e412fa/flag-pipe.png?token=Zlpheg%3ArnUUNrvIOSYF8K2jSJkNUyRVFgPIDHAwok2TmZBozfRHNTmmT7Wop-L_VylMyDSPMbk5fHotPJOtqwzUT7yREw#_taiga-refresh=wikipage:2924319)
+
+Palette:
+- ![#838383](https://via.placeholder.com/15/838383/000000?text=+) Gray (#838383)
+- ![#acacac](https://via.placeholder.com/15/acacac/000000?text=+) Light Gray (#acacac)
+- ![#9c9c9c](https://via.placeholder.com/15/9c9c9c/000000?text=+) Gray (#9c9c9c)
+
+## Flag Win
+
+Size: 64x48 pixels
+
+![Flag win](https://media-protected.taiga.io/attachments/5/b/f/0/1ca092c11808eb378e7477001effca6497a91eb7268f178f08272b9ce3f2/flag-win.png?token=Zlphew%3AHYFJWD3PB9nBlQmTdn4SVOGEl1Q6ffRR2xVJ-dPSz4A0H6ZZt8sIhKubiF-sZCP1pdDR7Bg0G_5kWKACeeXYuw#_taiga-refresh=wikipage:2924320)
+
+Palette:
+- ![#D52B1E](https://via.placeholder.com/15/D52B1E/000000?text=+) Rojo (#D52B1E)
+- ![#FCD116](https://via.placeholder.com/15/FCD116/000000?text=+) Amarillo (#FCD116)
+- ![#00853E](https://via.placeholder.com/15/00853E/000000?text=+) Verde (#00853E)
