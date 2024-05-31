@@ -354,6 +354,20 @@ Palette:
 - ![#ff7f45](https://via.placeholder.com/15/ff7f45/000000?text=+) Coral (#ff7f45)
 - ![#f4692b](https://via.placeholder.com/15/f4692b/000000?text=+) Pumpkin (#f4692b)
 
+## Broke Block
+
+Size: 16x16 pixels
+
+![Broke Block](https://media-protected.taiga.io/attachments/b/7/f/9/72c5a65f23822b1f3a3ad0890d8052fe74349125bf99c54efdd6039bdacd/block-used.png?token=ZlkpCA%3Ad1txz9t8Lz_Ouu9zh3lqQMs4cZddZMhA5Uht5C5X1uxRTTc6vtmiFSub5LGFueWipvq33e21ZI4s3vSikEgsBA#_taiga-refresh=wikipage:2912582)
+
+Palette:
+- ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
+- ![#0c3484](https://via.placeholder.com/15/0c3484/000000?text=+) Navy Blue (#0c3484)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#ff4f00](https://via.placeholder.com/15/ff4f00/000000?text=+) Orange (#ff4f00)
+- ![#ff7f45](https://via.placeholder.com/15/ff7f45/000000?text=+) Coral (#ff7f45)
+- ![#f4692b](https://via.placeholder.com/15/f4692b/000000?text=+) Pumpkin (#f4692b)
+
 ## Coin
 
 Size: 16x9 pixels
