@@ -377,7 +377,7 @@ Size: 40x20 pixels
 
 ### Body
 
-Size: 38x20pixels
+Size: 36x20pixels
 
 ![Pipe Body](https://media-protected.taiga.io/attachments/e/9/c/f/e1d59705f09f1761296ba92a75a99ff8e21f139e4c198a380206d15c8dfc/pipe-body-1.png?token=Zlke7A%3Au-bEHuOrAywohb_CbZYSAjy_YQH2NLajy4EiSUQ8cNCmdYA7e4_Asccl2Vp9ZwpgHo83sxVYn9q-UPTN3e9CmQ#_taiga-refresh=wikipage:2912549)
 
