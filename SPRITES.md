@@ -451,3 +451,15 @@ Palette:
 - ![#D52B1E](https://via.placeholder.com/15/D52B1E/000000?text=+) Rojo (#D52B1E)
 - ![#FCD116](https://via.placeholder.com/15/FCD116/000000?text=+) Amarillo (#FCD116)
 - ![#00853E](https://via.placeholder.com/15/00853E/000000?text=+) Verde (#00853E)
+
+## Motel
+
+Size: 256x128 pixels
+
+![Motel](https://media-protected.taiga.io/attachments/3/9/e/3/afad8560378e86d70c0144814618aab045b29061b7a94f95eef94f30fb51/motel.png?token=Zlpspw%3AuN4mo0QFQKCqUn1DieJAzBRKwvzdePQNEHdxePYv83cQdbi8H6EdwXGa22hQS1gwqTG4mvDAHQPb-jlem5LAxQ#_taiga-refresh=wikipage:2924334)
+
+Palette:
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#000000](https://via.placeholder.com/15/000000/ffffff?text=+) Black (#000000)
+- ![#00ff07](https://via.placeholder.com/15/00ff07/000000?text=+) Neon Green (#00ff07)
+- ![#ff2200](https://via.placeholder.com/15/ff2200/000000?text=+) Red (#ff2200)
