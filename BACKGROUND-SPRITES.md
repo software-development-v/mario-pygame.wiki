@@ -101,6 +101,9 @@ UnderWorld , customizacion : las minas de potosi oruro.
 
 Mundo acuatico, customizacion : El lago titicaca
 
+![under_water](https://github.com/software-development-v/mario-pygame/assets/124217970/e5901270-9813-45e7-8cf6-6eca36aa0c43)
+
+
 ## Copas de arboles - dia (Overworld ccon arboles grandes)
 
 Mundo de dia con arboles y puentes, customizacion :chapare - Santa Cruz.
