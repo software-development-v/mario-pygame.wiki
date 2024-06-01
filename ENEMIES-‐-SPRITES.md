@@ -12,7 +12,7 @@ Size: 16x16 pixels
 
 > Dying
 
-![Evoomba](https://media-protected.taiga.io/attachments/a/a/7/9/f07fc2913f42c1312b0e5f8eb380228626dfe6308c749f12fb4d7599b512/evoomba-dying.png?token=ZlCNkw%3Av5dyFaY_uG2OgXDCYIrsjI6kiscWF2nZU6AKqyuC-YMZ24zuXTsL8Mlo8Sfuwp6R5lwbx0YKQD6rASC9l3wVoA#_taiga-refresh=wikipage:2879041)
+![Evoomba](https://media-protected.taiga.io/attachments/a/a/7/9/f07fc2913f42c1312b0e5f8eb380228626dfe6308c749f12fb4d7599b512/evoomba-dying.png?token=ZlpeyA%3AYbscJ2gBb-mYh8S1nKbp0Pd61PhH3RZ_CDrrL6mLV1jHf-87wGnAkF2R6Nac1gSyeGycOK6709q7KzbqWtb5iA#_taiga-refresh=wikipage:2879041)
 
 Palette:
 - ![#000000](https://via.placeholder.com/15/000000/000000?text=+) Black (#000000)
