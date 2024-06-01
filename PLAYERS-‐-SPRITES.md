@@ -21,11 +21,11 @@ Size: 16x16 pixels
 
 > Dying
 
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/2/3/5/1/686afcff0f4b92641012dfebc119190c34aebd82e256da970362116f1355/el-pariente-foianini-lvl-1-dying.png?token=Zk0SWA%3AWuT9L85M5PM251g2HE6GBvMLj-LJORBy_Og3FWbQ_ZzmldjddnbLwoqZ0CJXX6EmIE38C9SYxwClqTnR0Qs-Jw#_taiga-refresh=wikipage:2863246)
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/2/3/5/1/686afcff0f4b92641012dfebc119190c34aebd82e256da970362116f1355/el-pariente-foianini-lvl-1-dying.png?token=Zlpexw%3AtYHKHtTu5u5gq1FEj_eYWnH9muwKRgcForI22pSDJB5E1l46hF5T_oNoGy_QVXSSZLUcM91LKAU62t7zkFr8kA#_taiga-refresh=wikipage:2863246)
 
 > Braking
 
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/4/a/9/a/280a587b2a40c09721f27fe080e81862bcb031d885ea4f91c1362e53272f/el-pariente-foianini-lvl-1-braking.png?token=Zk0apg%3ArQl7pd8Cb06J0G3lofMbxTFfmAVkTxFGI-nm3J0xk-CUVKh3tAhA4giHarcS6541oTEObsSJwnlYdIQsv_fzWg#_taiga-refresh=wikipage:2863392)
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/4/a/9/a/280a587b2a40c09721f27fe080e81862bcb031d885ea4f91c1362e53272f/el-pariente-foianini-lvl-1-braking.png?token=Zlpexw%3A52UEaTZ0GBSzPTwF5EAN6Fs0HEvIwsXrgWqn75IIcZcv5MgF0ozF8jpv-bcABKoom-v69vwMlAOCrBNfjpXdsA#_taiga-refresh=wikipage:2863392)
 
 > Tabling
 
@@ -114,7 +114,7 @@ Size: 32x32 pixels
 
 > Default
 
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/a/5/2/9/d6f890d74ca64da7f8924a39ec0da67728cf4066e148a28453b659fa24e9/el-pariente-foianini-lvl-2.png?token=Zkq68A%3A7HmfZHokoLbq6MLxUEbhDiMC0a8Q2kxPOFW06swWmN28iMPQu6QVOJa8Nuu0bAg4GDTedq1cctykDJSDYYEfIw#_taiga-refresh=wikipage:2809784)
+![El Pariente Foianini](https://media-protected.taiga.io/attachments/a/5/2/9/d6f890d74ca64da7f8924a39ec0da67728cf4066e148a28453b659fa24e9/el-pariente-foianini-lvl-2.png?token=Zlpexw%3Abw3adDv041QSIWrnjJbrPjmP1UKqUjkuQPr6mcZcpAcsusoSsDACck3jg6-oFte29qAgXhMo-yO4kaxRTREgaQ#_taiga-refresh=wikipage:2809784)
 
 > Walking
 
@@ -147,7 +147,7 @@ Palette:
 
 > Default
 
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/e/c/e/409f58ed61d48099e41da6f1d96a293b58d3e1d1bfe0561e49de7a6e7392/el-hijita-mamani-lvl-2.png?token=Zkq9iQ%3A1iTMVUIUlYWBYhWeSnoKUdc2SKakNWSDQYeHzAF1tulDoTv1OpW3qZrXzjRGLaC7rf6JJEI8YRZQlbeYHpdMBw#_taiga-refresh=wikipage:2809796)
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/8/8/4/1a9ee4d2fc3c11c9ec7ca4ade23cefdc83c01a2050a5939d359a4b7423fe/el-hijita-mamani-lvl-1.png?token=Zlpexw%3AsQ7i6LKB3GAy7SLA-5R_PcFRCpLPKUHl5XgUU85gbWDE7dYFIsovntiL1gvJs_La5GwVZuKUFVhXZzWXqpSsjA#_taiga-refresh=wikipage:2809793)
 
 > Walking
 
@@ -167,7 +167,7 @@ Palette:
 
 > Tabling
 
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/2/c/9/1/9b2c9dae0b6ec687b30f598ffdbc909c5aa76ca2ae9578bb04850faa1c77/el-hijita-mamani-lvl-2-tabling.gif?token=Zk9TvQ%3Ac95o2xKaK1Fpw__LMLt7wgegnK2YjDaTgDjNhy2Kfag2-AqjY1cpvwS5w6paaAFJ4QN9ciU4mBKzHewEwoT4pQ#_taiga-refresh=wikipage:2875229)
+![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/f/3/2/b5191b992faabf7fcfd4610a17ee952900da67cf76dc1fed8b3738b1708d/el-hijita-mamani-lvl-1-tabling.gif?token=Zlpexw%3A1F4Y91LbJiC0vTCzE4z6tKMKUQClrhuElB6h5ROfHR7I6bKV8xsihv9IWfVdR4FxJIi1yYwBtBOQY04ULEsZwg#_taiga-refresh=wikipage:2875439)
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
