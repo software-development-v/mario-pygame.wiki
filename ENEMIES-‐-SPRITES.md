@@ -32,7 +32,7 @@ Size: 24x16 pixels
 
 > Walking
 
-![Valvoopa](https://media-protected.taiga.io/attachments/b/f/8/d/098a66cf9acd385e69f60c15a919c8119191f399e9cfeb02d4308d78c9e2/valvoopa-walking.gif?token=ZlCgiQ%3AxzwNokDBzKt-DhFpghkAQvul4B0alx6_Yx5h4WYNo0HdaW44wfN0_vowCgM_iF6RN7huz0oyhXiUAqfdefVyLA#_taiga-refresh=wikipage:2881980)
+![Valvoopa](https://media-protected.taiga.io/attachments/b/f/8/d/098a66cf9acd385e69f60c15a919c8119191f399e9cfeb02d4308d78c9e2/valvoopa-walking.gif?token=ZlpeyA%3A82lxPh4NajKMlzitXr01uu274LDZWhqWtwNIsD3yrTmlIadFbk8zbN8lz8cAyIQCmKilFt7LC-gzIk7sCcXs4g#_taiga-refresh=wikipage:2881980)
 
 > Coming Out
 
@@ -40,7 +40,7 @@ Size: 24x16 pixels
 
 > Inside
 
-![Valvoopa](https://media-protected.taiga.io/attachments/6/7/b/9/738d0af529b30728c9d9fd8cb4ff7e0887dffffa2d475f54b24bd92cacf2/valvoopa-inside.png?token=ZlCllw%3AtmuWZylMoWYV_uRsDVSXvV4eVeymqEOwPDMLudN74XCk1nyXCaQ97KneeN_x4IjCABVqzS5rnqq73rGqmGxNzQ#_taiga-refresh=wikipage:2883867)
+![Valvoopa](https://media-protected.taiga.io/attachments/6/7/b/9/738d0af529b30728c9d9fd8cb4ff7e0887dffffa2d475f54b24bd92cacf2/valvoopa-inside.png?token=ZlpeyA%3AchhVO9znyc4O1KHb9AK7n4XNVGVnbZqkfcAvhZtbtp6fncSKpy8sSdlR2f_d09GDIFSFrGX9ZyD4lBtKMMNCHg#_taiga-refresh=wikipage:2883867)
 
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
