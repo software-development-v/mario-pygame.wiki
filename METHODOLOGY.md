@@ -34,7 +34,7 @@ Our team has decided to adopt the Scrum methodology for our project. Scrum is an
 * **Schedule:** Every Sunday at 7 pm
 * **Sprint Planning Sprint 0:** Duration 2 and half hours.
 
-### Stand-Ups 
+### Daily Stand-Ups 
 
 * **Frequency:** Twice a week
 * **Days:** Tuesday and Thursday
