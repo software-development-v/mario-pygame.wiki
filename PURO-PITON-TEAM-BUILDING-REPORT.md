@@ -17,16 +17,10 @@ On 06/08/24, Puro Piton's Software Development team held a team building day wit
 1. **Lunch and Conversation at the “Punto de Encuentro” Restaurant:** 
    - **Description:** The team shared a traditional meal that included Charque and Pique, accompanied by a beer, at the “Punto de Encuentro” restaurant.
    - **Objective:** To break the ice and encourage social interaction in a relaxed atmosphere.
-![WhatsApp Image 2024-06-08 at 12 47 29 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/adbd2720-0322-481e-a2b9-04af37ff581a)
-
-![WhatsApp Image 2024-06-08 at 12 47 29 PM (1)](https://github.com/software-development-v/mario-pygame/assets/135620350/55e449b0-01d2-4788-8994-971f2794f885)
 
 2. **Tour of the University of San Simón:**
    - **Description:** The team took a walk around the campus of the University of San Simon, followed by refreshments to take advantage of the time before the next activity.
    - **Objective:** To enjoy a different environment and relax, encouraging informal conversations and fellowship.
-![WhatsApp Image 2024-06-08 at 3 29 43 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/4c7b5b3f-7bb1-43de-875d-170102113da7)
-![WhatsApp Image 2024-06-08 at 3 29 42 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/4a1ee6ab-3edd-4d64-9d3f-56a64be8a14a)
-
 
 3. **Socializing and Games at the Restaurant-Bar “Fragmentos”:** 
    - **Description:** At the “Reencuentro” restaurant-bar, the team shared a few pitchers of drinks, socialized about personal and project issues, and participated in games such as “cacho”.
@@ -36,9 +30,6 @@ On 06/08/24, Puro Piton's Software Development team held a team building day wit
 4. **Evaluation and Feedback:**
    - **Description:** At the end of the activities, a feedback session was held where participants shared their experiences and lessons learned.
    - **Objective:** To identify areas for improvement and reinforce the positive aspects of team building.
-![WhatsApp Image 2024-06-08 at 3 43 09 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/afa5d24e-c319-4ef0-bc7e-12dacaab3723)
-![WhatsApp Image 2024-06-08 at 3 43 37 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/ae2fb9aa-14e0-4677-9445-68cbb8f9b32b)
-
 
 #### Results and Evaluation
 
@@ -64,3 +55,13 @@ The team building day was a success and met the objectives set. We noted that th
 * Morales Patty Manuel
 * Tancara Zambrana Jheremy 
 
+- **Photographs of the Event:**
+* **First Place:**
+![WhatsApp Image 2024-06-08 at 12 47 29 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/adbd2720-0322-481e-a2b9-04af37ff581a)
+![WhatsApp Image 2024-06-08 at 12 47 29 PM (1)](https://github.com/software-development-v/mario-pygame/assets/135620350/55e449b0-01d2-4788-8994-971f2794f885)
+* **Second Place:**
+![WhatsApp Image 2024-06-08 at 3 29 43 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/4c7b5b3f-7bb1-43de-875d-170102113da7)
+![WhatsApp Image 2024-06-08 at 3 29 42 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/4a1ee6ab-3edd-4d64-9d3f-56a64be8a14a)
+* **Third Place:**
+![WhatsApp Image 2024-06-08 at 3 43 09 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/afa5d24e-c319-4ef0-bc7e-12dacaab3723)
+![WhatsApp Image 2024-06-08 at 3 43 37 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/ae2fb9aa-14e0-4677-9445-68cbb8f9b32b)
