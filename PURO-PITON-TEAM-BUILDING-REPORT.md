@@ -56,17 +56,17 @@ The team building day was a success and met the objectives set. We noted that th
 
 ### Photographs of the Event:
 
-### First Place:
+#### First Place:
 
 ![WhatsApp Image 2024-06-08 at 12 47 29 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/adbd2720-0322-481e-a2b9-04af37ff581a)
 ![WhatsApp Image 2024-06-08 at 12 47 29 PM (1)](https://github.com/software-development-v/mario-pygame/assets/135620350/55e449b0-01d2-4788-8994-971f2794f885)
 
-### Second Place:
+#### Second Place:
 
 ![WhatsApp Image 2024-06-08 at 3 29 43 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/4c7b5b3f-7bb1-43de-875d-170102113da7)
 ![WhatsApp Image 2024-06-08 at 3 29 42 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/4a1ee6ab-3edd-4d64-9d3f-56a64be8a14a)
 
-### Third Place:
+#### Third Place:
 
 ![WhatsApp Image 2024-06-08 at 3 43 09 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/afa5d24e-c319-4ef0-bc7e-12dacaab3723)
 ![WhatsApp Image 2024-06-08 at 3 43 37 PM](https://github.com/software-development-v/mario-pygame/assets/135620350/ae2fb9aa-14e0-4677-9445-68cbb8f9b32b)
