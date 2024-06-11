@@ -1,4 +1,4 @@
-Written
+POCs
 
 1. [POC - Camera scrolling (simulation) and map display](https://tree.taiga.io/project/denis-gandel-puro-piton/wiki/poc-camera-scrolling-simulation-and-map-display)
 2. [POC - Handling of jumps and jumps with movements](https://tree.taiga.io/project/denis-gandel-puro-piton/wiki/poc-handling-of-jumps-and-jumps-with-movements)
@@ -8,7 +8,7 @@ Written
 6. [POC - Gombaa Enemies Movements](https://tree.taiga.io/project/denis-gandel-puro-piton/wiki/poc-using-sprites-for-movements)
 
 
-Spikes
+SPIKEs
 1. [SPIKE - Tile Mapping]()
 
 
