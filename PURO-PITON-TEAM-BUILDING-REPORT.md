@@ -18,11 +18,11 @@ On 06/08/24, Puro Piton's Software Development team held a team building day wit
    - **Description:** The team shared a traditional meal that included Charque and Pique, accompanied by a beer, at the “Punto de Encuentro” restaurant.
    - **Objective:** To break the ice and encourage social interaction in a relaxed atmosphere.
 
-2. **2. Tour of the University of San Simón: **
+2. **2. Tour of the University of San Simón:**
    - **Description:** The team took a walk around the campus of the University of San Simon, followed by refreshments to take advantage of the time before the next activity.
    - **Objective:** To enjoy a different environment and relax, encouraging informal conversations and fellowship.
 
-3. **Socializing and Games at the Restaurant-Bar “Reencuentro”:** ** Description:** At the restaurant-bar “Reencuentro”.
+3. **Socializing and Games at the Restaurant-Bar “Fragmentos”:** 
    - **Description:** At the “Reencuentro” restaurant-bar, the team shared a few pitchers of drinks, socialized about personal and project issues, and participated in games such as “cacho”.
    - **Objective:** To strengthen interpersonal relationships and create an atmosphere of camaraderie through fun activities.
 
