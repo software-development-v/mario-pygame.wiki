@@ -37,15 +37,15 @@ Collider scaled size: 33.75 x 56.25 pixels
 
 # ENEMIES
 ## EVOOMBA
-Collider size: 
+Collider size: 10 x 14 pixels
 
-Collider scaled size: 
+Collider scaled size: 37.5 x 52.5 pixels
 
-![]()
+![Evoomba collider](https://imagizer.imageshack.com/img923/3631/wDcy1J.png)
 
 ## VALVOOPA
-Collider size: 
+Collider size: 14 x 14 pixels
 
-Collider scaled size: 
+Collider scaled size: 52.5 x 52.5 pixels
 
-![]()
+![Valvoopa collider](https://imagizer.imageshack.com/img922/2512/p5Di50.png)
