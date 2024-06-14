@@ -1,0 +1,51 @@
+# PLAYERS
+## NORMAL
+Collider size: 11 x 16 pixels
+
+Collider scaled size: 41.25 x 60 pixels
+
+![Player normal collider](https://imagizer.imageshack.com/img922/9648/lX4hFk.png)
+
+## BIG
+Collider size: 14 x 32 pixels
+
+Collider scaled size: 52.5 x 120 pixels
+
+![Player big collider](https://imagizer.imageshack.com/img922/2379/UF0iRY.png)
+
+# BLOCKS
+## BRICKS, BROKEN BLOCK, MASTERY BLOCK, WALL
+Collider size: 16 x 16 pixels
+
+Collider scaled size: 60 x 60 pixels
+
+![Any blocks collider](https://imagizer.imageshack.com/img924/420/sh6v7w.png)
+
+## PIPE
+Collider size: 28 x 32 pixels
+
+Collider scaled size: 105 x 120 pixels
+
+![Pipe collider](https://imagizer.imageshack.com/img922/8404/ZRng08.png)
+
+## COIN
+Collider size: 9 x 15 pixels
+
+Collider scaled size: 33.75 x 56.25 pixels
+
+![Coin collider](https://imagizer.imageshack.com/img922/1779/su7nwo.png)
+
+# ENEMIES
+## EVOOMBA
+Collider size: 
+
+Collider scaled size: 
+
+![]()
+
+## VALVOOPA
+Collider size: 
+
+Collider scaled size: 
+
+![]()
