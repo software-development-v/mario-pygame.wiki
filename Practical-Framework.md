@@ -23,20 +23,38 @@ graph TD
 
    Hay muchos programas y herramientas disponibles para hacer juegos con Python, lo que facilita el proceso de hacer el juego de Mario.
 
-- Multiplataforma:
+- Portabilidad:
 
    Python es multiplataforma , lo que nos permite ejecutarlo en cualquier lugar y como es interpretado se hace mas facil la portacion de aplicaciones en python a otras plataformas
 
-
-- Es Fácil de Cambiar y Mejorar:
-
-   Si hay algo que queremos cambiar o mejorar en el juego, podemos hacerlo fácilmente con Python sin necesidad de empezar de cero.
 
 - Conocimiento del lenguaje:
 
   En el equipo todos tienen conocimiento y experiencia en el lenguaje por lo cual empezar con el projecto sera mucho mas rapido
 
 
+### Pygame
+
+- Flexibilidad y Control Total
+
+
+   Pygame ofrece control total sobre todos los aspectos del juego, permitiendo personalización específica y comprensión detallada del funcionamiento interno de los videojuegos.
+
+
+- Comunidad y Recursos
+
+
+   Pygame cuenta con una comunidad activa que proporciona soporte, tutoriales y ejemplos de código, facilitando la resolución de problemas y el aprendizaje continuo.
+
+- Coste-Efectividad
+
+
+   Pygame es de código abierto y gratuito, ideal para estudiantes, aficionados y pequeños estudios de desarrollo que no quieren invertir en costosas licencias de software.
+
+- Integración con Otras Bibliotecas
+
+
+   Pygame se integra fácilmente con otras bibliotecas de Python, como NumPy y SciPy, ampliando las capacidades del desarrollo de juegos.
 
 
 ### POCs
