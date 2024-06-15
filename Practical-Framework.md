@@ -17,11 +17,12 @@ graph TD
 #### Python:
 - Fácil de Aprender y Usar:
 
-   Python es fácil de aprender y usar, lo que permite a los desarrolladores concentrarse en hacer el juego divertido en lugar de preocuparse por la programación complicada.
+   Python es fácil de aprender y usar, lo que permite a los desarrolladores concentrarse en las funcionalidades core del juego en lugar de preocuparse por la programación complicada.
 
 - Muchos Recursos Disponibles:
 
-   Hay muchos programas y herramientas disponibles para hacer juegos con Python, lo que facilita el proceso de hacer el juego de Mario.
+   Hay muchos programas y herramientas bien documentadas disponibles para hacer juegos con Python, lo que facilita el proceso de hacer juegos , ya que la basta comunidad aporta  con projectos de juegos e incluso bibliotecas que aceleran el desarrollo.
+   
 
 - Portabilidad:
 
