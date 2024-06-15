@@ -122,7 +122,8 @@ Castillo, customizacion : en proceso.Bowzer va ser evo.
 
 ## menu
 
-![menu_back](https://github.com/software-development-v/mario-pygame/assets/124217970/e5e06980-8651-49aa-8ae6-64d6ba586c50)
+![menu_back](https://github.com/software-development-v/mario-pygame/assets/124217970/2f6cb0f0-20e3-42c5-b53c-d77952e60290)
+
 
 
 
