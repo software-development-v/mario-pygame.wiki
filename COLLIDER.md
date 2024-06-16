@@ -49,3 +49,32 @@ Collider size: 14 x 14 pixels
 Collider scaled size: 52.5 x 52.5 pixels
 
 ![Valvoopa collider](https://imagizer.imageshack.com/img922/2512/p5Di50.png)
+
+# POWER UPS
+## PASTEL
+Collider size: 16 x 16 pixels
+
+Collider scaled size:
+
+![Pastel](https://imagizer.imageshack.com/img922/2732/99bwqE.png)
+
+## BUÑUELO
+Collider size: 16 x 16 pixels
+
+Collider scaled size:
+
+![]()
+
+## COCA PLANT
+Collider size: 12 x 12 pixels
+
+Collider scaled size:
+
+![Coca plant](https://imagizer.imageshack.com/img923/7676/qEfLZ4.png)
+
+## ALCOHOL CAIMAN
+Collider size: 12 x 16 pixels
+
+Collider scaled size:
+
+![Alcohol caiman](https://imagizer.imageshack.com/img922/4430/WzHyfj.png)
