@@ -63,7 +63,7 @@ Collider size: 16 x 16 pixels
 
 Collider scaled size:
 
-![]()
+![Bunuelo](https://imagizer.imageshack.com/img923/5219/hSRIdn.png)
 
 ## COCA PLANT
 Collider size: 12 x 12 pixels
