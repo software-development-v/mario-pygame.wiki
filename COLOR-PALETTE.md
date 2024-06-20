@@ -17,3 +17,8 @@ Palette:
 > Objective: To create a challenging and emotionally intense environment.
 
 The color palette of the play area uses brighter and more vivid colors. This seeks to generate a challenging and emotionally intense environment, increasing the player's excitement and engagement.
+
+Palette:
+- ![#FFD700](https://via.placeholder.com/15/FFD700/000000?text=+) Gold (#FFD700)
+- ![#FF4500](https://via.placeholder.com/15/FF4500/000000?text=+) Orange Red (#FF4500)
+- ![#8B4513](https://via.placeholder.com/15/8B4513/000000?text=+) Saddle Brown (#8B4513)
