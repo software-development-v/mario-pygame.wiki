@@ -1,5 +1,5 @@
 
-![Screenshot from 2024-06-20 14-26-39](https://github.com/software-development-v/mario-pygame/assets/89496406/322242eb-b4cd-4348-a2ad-6572b463b9be)
+![Screenshot from 2024-06-20 15-25-56](https://github.com/software-development-v/mario-pygame/assets/89496406/53cb2904-6dcb-4f44-80c1-1bbe1db5bb51)
 
 The main idea in the generation of our palettes is to implement a separation of colors for each area, BACKGROUND and GAME, in order to improve the player's experience.
 
