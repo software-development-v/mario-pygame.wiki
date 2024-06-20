@@ -7,29 +7,7 @@ Size: 16x16 pixels
 
 ### El "Pariente" Foianini
 
-> Default
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/8/d/5/7/98de97db5f01200fbd77edced98f42bb1de74c65addb8231110b59950fed/el-pariente-foianini-lvl-1.png?token=Zkq4Fg%3Az6vO3dA4obQMw_ICPjphBDyAWQHrpeL5Iqnv5Uqic8wmth8Pa1aaGUJ1hPP0iuirmOnvXI_oMy869QTyDxbnHQ#_taiga-refresh=wikipage:2809754)
-
-> Walking
-
-![El Pariente Foianini LVL 1 Walking](https://media-protected.taiga.io/attachments/3/c/e/4/ec9a8defd49ae749e08f8794ef579b652ff68a57050d833b56d633a8b032/el-pariente-foianini-lvl-1-walking.gif?token=ZkvrRg%3AoOeqZOIrYhfWbAEWhmXbZ7CdLqWcYA6RHBblygKwwA0qVC5McUSddZGVwKiAG6WcXuU_5K2UgZDBQbsGs4cC9g#_taiga-refresh=wikipage:2830108)
-
-> Jumping
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/3/1/f/b/a70205719e17e0cd064d6e7e46dfe681ae17e8b73392fe439138d6690410/el-pariente-foianini-lvl-1-jumping.png?token=Zk0Kxg%3Airl76zJXqXopcijXwyFzIWykSoaJfv3mbc8darvkg39DSCuCH8T9LI01nJsN-1mSr2LTDEQTc3OkTj5Av5xgeA#_taiga-refresh=wikipage:2863210)
-
-> Dying
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/2/3/5/1/686afcff0f4b92641012dfebc119190c34aebd82e256da970362116f1355/el-pariente-foianini-lvl-1-dying.png?token=Zlpexw%3AtYHKHtTu5u5gq1FEj_eYWnH9muwKRgcForI22pSDJB5E1l46hF5T_oNoGy_QVXSSZLUcM91LKAU62t7zkFr8kA#_taiga-refresh=wikipage:2863246)
-
-> Braking
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/4/a/9/a/280a587b2a40c09721f27fe080e81862bcb031d885ea4f91c1362e53272f/el-pariente-foianini-lvl-1-braking.png?token=Zlpexw%3A52UEaTZ0GBSzPTwF5EAN6Fs0HEvIwsXrgWqn75IIcZcv5MgF0ozF8jpv-bcABKoom-v69vwMlAOCrBNfjpXdsA#_taiga-refresh=wikipage:2863392)
-
-> Tabling
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/b/8/a/4/e84ed8e98ca41e8b2898911fe7199cd5fa3936e26ae386e2f14b4e9c9027/el-pariente-foianini-lvl-1-tabling.gif?token=Zk9iww%3AhwjhRSNdJS5YkdywwSs3tOesDYbfSs01tdP4NRjE_BikKVRwx3qVExiKFI03j9p9426EYdH0dK7L3C-z7VIZ2g#_taiga-refresh=wikipage:2875441)
+![El Pariente Foianini](https://imagizer.imageshack.com/img922/6438/ykjB91.png)
 
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
@@ -40,29 +18,7 @@ Palette:
 
 ### El "Hijita" Mamani
 
-> Default
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/8/8/4/1a9ee4d2fc3c11c9ec7ca4ade23cefdc83c01a2050a5939d359a4b7423fe/el-hijita-mamani-lvl-1.png?token=Zkq8cg%3Ak6Z9XjhgXsMQX8Y7gjSgm0wLcE_D8csetecIxHcinZylOD2RMKb6_ScaV0g6nrxohM-zkH9z_jyI4iOR96W0LA#_taiga-refresh=wikipage:2809793) 
-
-> Walking
-
-![El Hijita Mamani Walking](https://media-protected.taiga.io/attachments/4/3/3/0/41e1db8b399348c5c316fbe0f0cdd958c67d2595a4b3e6a61c9d80e22829/el-hijita-mamani-lvl-1-walking.gif?token=Zk0DZQ%3AMJScrE2ivZHYEH16Buyu23uaD4piDWa2dBwdk1S_TC-dd8loaM3T1cor2qx3Sn3MAyV4274e3NEv1qme-kmWcQ#_taiga-refresh=wikipage:2863147)
-
-> Jumping
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/6/7/d/a/1f8333c4b536e95452b2f52486f112910812a5cde697d5e614063c12f53b/el-hijita-mamani-lvl-1-jumping.png?token=Zk0MMg%3A78REHc79V4hUfKOQ_Ql5S3nTHXA78uWzr9x0FDpEaSi5gkdkTEffUtlqL465ErcAGjKyAKp1H8nhRQLACx3nSA#_taiga-refresh=wikipage:2863214)
-
-> Dying
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/e/2/e/6/486fcfb197c3d4e2c2f41e56235f7f29557e871ce4e6168d408a8dfc91b9/el-hijita-mamani-lvl-1-dying.png?token=Zk0SVw%3AYsxV2Q0C6RMSp2OU1HZdlxkc18fIkYeSvLz8wAnfy20Cy8LxSs7Uy76-_xVlPCr5mj4uehfNjozPYPfLbOdNiQ#_taiga-refresh=wikipage:2863245)
-
-> Braking
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/a/d/f/b/a6ee1683fb8ed4f7dddbae1f1340477ca59967ccd05a8860d747bb186c3b/el-hijita-mamani-lvl-1-braking.png?token=Zk0apg%3AaTHaoMpK3gG1buMFm5YjSg97yUD0Ygdqc0M6qIZ6al1AO9gKGPKbrI2qXkmV-uc-9gnwQIe803ZI0w3rqYmgGg#_taiga-refresh=wikipage:2863393)
-
-> Tabling
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/f/3/2/b5191b992faabf7fcfd4610a17ee952900da67cf76dc1fed8b3738b1708d/el-hijita-mamani-lvl-1-tabling.gif?token=Zk9iwg%3ALiMlmG5NP_W-kZoXrLWEEJVG6YFOmqud18sCYrqeMeoUD7ljIK3kBDefQpjiDycuiiTj4pJEnqeEZiBx4Uh8LA#_taiga-refresh=wikipage:2875439)
+![El Hijita Mamani](https://imagizer.imageshack.com/img922/3141/wcodlr.png) 
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
@@ -75,29 +31,7 @@ Palette:
 
 ### El "Cumpa" Mendez
 
-> Default
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/f/d/4/6/3a6145c8d1f10f5005f72185cf365a34e2dc6f47c43c015177badbfc0e28/el-cumpa-mendez-lvl-1.png?token=Zkq-Uw%3A-ZIbHMQwWtSu-np48iNCwnBMx74OwXtshcCU4I-dOL8LZtK7PfW5tOuSYp_da5Hx07xnfG4qusTE0PgEtAUTXQ#_taiga-refresh=wikipage:2809797)
-
-> Walking
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/1/a/a/8/3b994dbe05d465f1163eee3c7b2c739fd42e54604eae7d9d9c3d00d4c404/el-cumpa-mendez-lvl-1-walking.gif?token=Zk0F5Q%3AtHRVhNSDgOAJ-fKiy3hEttGR2AXIxdpOembesW0gHKTOy0TZHRx7PUprWL5j0hmfOU1b5bif3fryCyY-vMViqw#_taiga-refresh=wikipage:2863172)
-
-> Jumping
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/2/3/4/1/23b3af442aedcd8857a54fafeb4ff79600fdfb50c33d34667c97f52ff8b4/el-cumpa-mendez-lvl-1-jumping.png?token=Zk0NdQ%3AedIHVVUmDBEkYP8xEduJqS6Cqh9qb9zWprik-hyjrFkg6J1lZeJyrNckKS31uDsyT0M_PsgETR96P5DB3Qkydw#_taiga-refresh=wikipage:2863219)
-
-> Dying
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/c/0/6/f/879ec17b52f2296fc868c686f9b2e71a4998c8c03f4079f0e28f117fd33d/el-cumpa-mendez-lvl-1-dying.png?token=Zk0SVw%3A1flxb09yBxeBQpNIC0G1eVXm33cievu4DoW5NncaS-Y86HIV-oVeAtelAstQuY1h0rbNyZiORGVDLRtrDWYNBg#_taiga-refresh=wikipage:2863244)
-
-> Braking
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/3/e/a/2/921d06de653663ecf51c879d2cd935abe96e2d182fdb37f14fb54f89d824/el-cumpa-mendez-lvl-1-braking.png?token=Zk0apg%3AnxdzNJIMC9RHThysV7iJ-OxyvhqcTiykn2cEw6jktqXUT2V9ukcY1UipZdEyOdgrI5wcF0pJYqkB49R4v_j1fw#_taiga-refresh=wikipage:2863391)
-
-> Tabling
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/3/6/7/7/7755f3673e0566b0300bcc55a9a3879263e724e49763f1aa613fb7312aa6/el-cumpa-mendez-lvl-1-tabling.gif?token=Zk9iww%3AD3ucenIZd9iV5X4Gr8MgR-YLpZHWC6khzctBfpI4PPX5-Mp7yg5ypq8JqKpXyspMtLtcFycoFCcDquWqxblzGw#_taiga-refresh=wikipage:2875440)
+![El Cumpa Mendez](https://imagizer.imageshack.com/img923/2343/soFGJP.png)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
@@ -112,29 +46,7 @@ Size: 32x32 pixels
 
 ### El "Pariente" Foianini
 
-> Default
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/a/5/2/9/d6f890d74ca64da7f8924a39ec0da67728cf4066e148a28453b659fa24e9/el-pariente-foianini-lvl-2.png?token=Zlpexw%3Abw3adDv041QSIWrnjJbrPjmP1UKqUjkuQPr6mcZcpAcsusoSsDACck3jg6-oFte29qAgXhMo-yO4kaxRTREgaQ#_taiga-refresh=wikipage:2809784)
-
-> Walking
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/2/c/c/9/51613a5dcea2624076c7b673d954bff0e9616b3a855a8a7213363a841834/el-pariente-foianini-lvl-2-walkingg.gif?token=Zk5auQ%3AygDlYaPIczXlS5755UkZJlDFa7q-3OuulGw4GsWuVp47SKWXsb2R-Vs_peglzdt_rb9Uj99_bzQY5zpOFEhklA#_taiga-refresh=wikipage:2870779)
-
-> Jumping
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/4/f/9/8/3264bba44bb40602db47646dd6ab732ed9abf3e9a26c1fe229cb0adfaa21/el-pariente-foianini-lvl-2-jumping.png?token=Zk7Dlw%3AGqHabTNSEvHdpaa1Wbq6tkNUrSRvqgA5hdSduXH91PDBfLZwInwuNAW_i-GO-s7LBB5XT8V3bEvugiqUb7di8A#_taiga-refresh=wikipage:2872174)
-
-> Ducking
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/f/d/d/f/98050cd00a8c2e8bd15703570bc9d18f36c555977fb7ea32851d8f698edf/el-pariente-foianini-lvl-2-ducking.png?token=Zk9EVg%3AvWPs10ZPkaRkN63bope87D_XNIXpBBxs3_59oXfDZYCA1eiIm2G3qqDcpC06zKfgC7804scfYRvgk-jeIxYwHQ#_taiga-refresh=wikipage:2874944)
-
-> Braking
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/1/b/5/b/f4414ff694dd7d844ebcb05dcefda8ef5336325565379191813c289be8fa/el-pariente-foianini-lvl-2-braking.png?token=Zk9NfQ%3ACwx6yZ1uVPRFZ6BrtxfNUave5Q_TdXDlG6W2qsGgWcMa7iFCOpO96Ljorm3iW_R-ighkesSDcxeIqQpK5hULXA#_taiga-refresh=wikipage:2875057)
-
-> Tabling
-
-![El Pariente Foianini](https://media-protected.taiga.io/attachments/c/3/2/8/2e4ebd09b0c8bf062cd5917c9cf927d423a28ed84c57b00b0abd4891cc31/el-pariente-foianini-lvl-2-tabling.gif?token=Zk9TvQ%3ABzY6ku90MrAT4mczdKLNlym5Uzg-2DZUx_oKQ-klJfoGVg-D9IvW0NhxceLkxx5oN6U_EPl6dyV5LcsrmyCvzg#_taiga-refresh=wikipage:2875228)
+![El Pariente Foianini](https://imagizer.imageshack.com/img922/4372/RBfyxC.png)
 
 Palette:
 - ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
@@ -145,29 +57,7 @@ Palette:
 
 ### El "Hijita" Mamani
 
-> Default
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/8/8/4/1a9ee4d2fc3c11c9ec7ca4ade23cefdc83c01a2050a5939d359a4b7423fe/el-hijita-mamani-lvl-1.png?token=Zlpexw%3AsQ7i6LKB3GAy7SLA-5R_PcFRCpLPKUHl5XgUU85gbWDE7dYFIsovntiL1gvJs_La5GwVZuKUFVhXZzWXqpSsjA#_taiga-refresh=wikipage:2809793)
-
-> Walking
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/b/e/8/5/d5653f382f2f98651c0c64f710aa4e0523f6cc7fe04ba80538abd8d40394/el-hijita-mamani-lvl-2-walkingg.gif?token=Zk5jYw%3Au4PsQAzbHryMv4m56PjO_HLpE5NESrSIhER_W_CkCDnJbcC6IFzAUVVuMiXyKw2hNeiu0iWOyf7S_xJJK2de6g#_taiga-refresh=wikipage:2871095)
-
-> Jumping
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/6/4/f/8/79fd34e2920d2ee9415f853a2bad3a1bc4fcc5ef73e07070d5986734accc/el-hijita-mamani-lvl-2-jumping.png?token=Zk7Dlw%3A0P-uFgzc5n1NZfcIbK77C5k0U_Pihk8TDI2yBsRmRJzq4AEiugAsRk8Eji7WjPq2h1VecA8eLgCifjL_r4zxxg#_taiga-refresh=wikipage:2872173)
-
-> Ducking
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/4/d/3/0/1431c47b28b73a55a741fdced81082827c2068d6821b566b1d8361fbb4e6/el-hijita-mamani-lvl-2-ducking.png?token=Zk9EVQ%3AOZNiE_NWHw97xraYzXZavMl3VFrKr-xZMFwT52ULV-3QBc0QbENI865hT7LZjDTmJ6bthAup38uLBV0BzZSBSg#_taiga-refresh=wikipage:2874942)
-
-> Braking
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/3/8/5/2/59cdea16629a8f4d873626981cec756fbc85ea2f991f100fe0f8d608afcc/el-hijita-mamani-lvl-2-braking.png?token=Zk9NfA%3AtvhWtYPc0gHRY6DuqOn_E05lG_tRzrD050pACEmCKwAN9JMTvq8gu8gRXrjiSpC-yK1cLc6swRpDYAQ5CdxW9A#_taiga-refresh=wikipage:2875056)
-
-> Tabling
-
-![El Hijita Mamani](https://media-protected.taiga.io/attachments/8/f/3/2/b5191b992faabf7fcfd4610a17ee952900da67cf76dc1fed8b3738b1708d/el-hijita-mamani-lvl-1-tabling.gif?token=Zlpexw%3A1F4Y91LbJiC0vTCzE4z6tKMKUQClrhuElB6h5ROfHR7I6bKV8xsihv9IWfVdR4FxJIi1yYwBtBOQY04ULEsZwg#_taiga-refresh=wikipage:2875439)
+![El Hijita Mamani](https://imagizer.imageshack.com/img924/6192/96ThzF.png)
 
 Palette:
 - ![#bb0000](https://via.placeholder.com/15/bb0000/000000?text=+) Red (#bb0000)
@@ -181,29 +71,7 @@ Palette:
 
 ### El "Cumpa" Mendez
 
-> Default
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/e/3/e/9/ead8885a7dc474647c7985895b4d822d9b17b3d91f3d8b53aef88347cfe6/el-cumpa-mendez-lvl-2.png?token=Zkq_Jw%3APqB0VZgIUY1Ez7tMokJhRQtheKgWMfr3CGVOnZqHarASNvShvX3hxh2u38Pj2nHRMd-kJ8HFVu9T-QE098zEQQ#_taiga-refresh=wikipage:2809804)
-
-> Walking
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/8/e/6/b/eaefd0a0b065944663ac90851df1c4c7350d58ce54e47697f4f04862d003/el-cumpa-mendez-lvl-2-walking.gif?token=Zk5e4A%3ApakCTb9RquRYMGd7AL2v5umBs7ewLOOM9IZCJrrxtQh3nXZLLVpnMRGaqtaB8IapucpF-ef2ct7Nqt3P9qN6zQ#_taiga-refresh=wikipage:2870789)
-
-> Jumping
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/3/8/c/7/4e581e7d03c97219a671577e6226aeb836751f8104fd0f994b8d7f8ab456/el-cumpa-mendez-lvl-2-jumping.png?token=Zk7DmA%3AS2SflBoaZE-Pf7L2VXqmCYjh4s94UOD5VSJX9yiuvNdVnAzpEmqJ56lewV6Bx-7LT9amgwOpABWXfTIguwJWKw#_taiga-refresh=wikipage:2872175)
-
-> Ducking
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/a/9/a/d/d1c2f11f78802255aecd29912fd737ccdd6a4a31612d30e8bb0f3100c27d/el-cumpa-mendez-lvl-2-ducking.png?token=Zk9EVg%3A-R3hIhzwNjX8042WHsFY5jSX8--Pu5AKBH0J9vjI_6g-TGdoe3_O66edbQVERsoyJ606MfYA-aviJzx5GhfVlQ#_taiga-refresh=wikipage:2874943)
-
-> Braking
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/5/4/9/2/0ffaf39f68f6cc580f718eb9c947e20cb733e2adc6a0d448a99f879e5224/el-cumpa-mendez-lvl-2-braking.png?token=Zk9NfQ%3AgtZAFMmCcXOSIsn-d4661OZX6a3iczYTD-tfh6cqBl-1gCydjbGz01QD2pe3Azvm8bxQemTU9D1razgGIMCYPQ#_taiga-refresh=wikipage:2875058)
-
-> Tabling
-
-![El Cumpa Mendez](https://media-protected.taiga.io/attachments/4/9/0/3/4065d4184aa3c4a9432e6c351450ec245a0c09c901b72d949c290bcace07/el-cumpa-mendez-lvl-2-tabling.gif?token=Zk9TvQ%3AEXcKs4q9pdquugwACWoGyy8VbVNqKR6oUMqKTnghWvY56CMCsWnBd-3O-gMKNZ_MLIPS_w7jaxj8ynbpB70Hng#_taiga-refresh=wikipage:2875230)
+![El Cumpa Mendez](https://imagizer.imageshack.com/img923/8476/p2veD7.png)
 
 Palette:
 - ![#9d3f00](https://via.placeholder.com/15/9d3f00/000000?text=+) Dark Orange (#9d3f00)
