@@ -5,6 +5,14 @@ The main idea in the generation of our palettes is to implement a separation of 
 
 Our game background is designed with soft, neutral colors to create a sense of tranquility. This helps to avoid distractions and sensory overload, providing a smooth and pleasant gaming experience.
 
+Palette:
+- ![#32CBEA](https://via.placeholder.com/15/32CBEA/000000?text=+) Light Blue (#32CBEA)
+- ![#53A548](https://via.placeholder.com/15/53A548/000000?text=+) Medium Green (#53A548)
+- ![#4C934C](https://via.placeholder.com/15/4C934C/000000?text=+) Green (#4C934C)
+- ![#8AC926](https://via.placeholder.com/15/8AC926/000000?text=+) Lime Green (#8AC926)
+- ![#285943](https://via.placeholder.com/15/285943/000000?text=+) Dark Green (#285943)
+- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+
 # GAME
 > Objective: To create a challenging and emotionally intense environment.
 
