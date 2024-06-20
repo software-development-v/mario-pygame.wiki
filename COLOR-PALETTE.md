@@ -11,7 +11,7 @@ Palette:
 - ![#4C934C](https://via.placeholder.com/15/4C934C/000000?text=+) Green (#4C934C)
 - ![#8AC926](https://via.placeholder.com/15/8AC926/000000?text=+) Lime Green (#8AC926)
 - ![#285943](https://via.placeholder.com/15/285943/000000?text=+) Dark Green (#285943)
-- ![#ffffff](https://via.placeholder.com/15/ffffff/000000?text=+) White (#ffffff)
+- ![#f1f1f1](https://via.placeholder.com/15/f1f1f1/000000?text=+) Seashell (#f1f1f1)
 
 # GAME
 > Objective: To create a challenging and emotionally intense environment.
