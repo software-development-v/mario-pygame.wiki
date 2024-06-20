@@ -1,6 +1,6 @@
 ## Pastel
 
-![pastel](https://media-protected.taiga.io/attachments/5/0/c/d/3c3d596274a244e84179019ef879fc1f3133160c89a9ddd626514c236581/pastel.png?token=ZlXeyQ%3AXibky2TPATOfgoOr5IQZXStMkO_HjuLwrtMVDApwirSjYtqHf4Nvex-JY_RQTKMG3xUiij1hhBbezwHGykETIA#_taiga-refresh=wikipage:2900353)
+![pastel](https://imagizer.imageshack.com/img923/9501/HjCPGH.png)
 
 Palette:
 - ![#d6a155](https://via.placeholder.com/15/d6a155/000000?text=+) Light Brown (#d6a155)
@@ -13,7 +13,7 @@ Palette:
 
 Size: 16x16 pixels
 
-![Coca Plant](https://media-protected.taiga.io/attachments/7/b/3/0/e850041752de06edf1d471ee28a2ed49e6fb28a79d474152e3ce9c740ec9/coca-plant.gif?token=Zktv9w%3A_9w6VDtQtuWoNqx8ZLZbXCkfnNICLQlHRVHo7L3v4FMYVIbHdpGu4vdma0aq9EHj87ZDrTUuVeMyqVMMYNyKkg#_taiga-refresh=wikipage:2827310)
+![Coca Plant](https://imagizer.imageshack.com/img924/6458/djatef.png)
 
 Palette:
 - ![#6f4e37](https://via.placeholder.com/15/6f4e37/000000?text=+) Coffee Brown (#6f4e37)
@@ -27,13 +27,15 @@ Palette:
 
 Size: 8x8 pixels
 
-![Pijchuball](https://media-protected.taiga.io/attachments/5/d/8/9/0fa6da0014654e37216208079d64bf2b65ecb7977b30ae0284975b0e2f27/pijchuball-1.gif?token=ZlSQuA%3A6BM_ryfMzze98Tyhrm7hOTc_2p_Jow4t8eMdV2adzK9YwOaSl0jLxb2uQlULF5vDtSTXcwgqyBr2FzYZkPPliA#_taiga-refresh=wikipage:2895880)
+![Pijchuball](https://imagizer.imageshack.com/img923/7302/OPAcJ9.png)
 
 > Phase 2
 
 Size: 16x16 pixels
 
-![Pijchuball](https://media-protected.taiga.io/attachments/5/0/b/9/ca1796c744fa751e7648d4423a9d4d53663543042a7339125985be07cc80/pijchuball-2.gif?token=ZlSUyQ%3AWDx0BtJoiSasDQ4MvIQIKS94XQzhdb6qdvihX3xF6ETqdCKwEfBKPgF82q1FXyGK5VWE5ffi5ouBa73fA1qBrg#_taiga-refresh=wikipage:2895947)
+![Pijchuball](https://imagizer.imageshack.com/img924/851/gS2hy9.png)
+![Pijchuball](https://imagizer.imageshack.com/img923/5145/HLvs3M.png)
+![Pijchuball](https://imagizer.imageshack.com/img924/7637/L9qVfx.png)
 
 Palette:
 - ![#1c7600](https://via.placeholder.com/15/1c7600/000000?text=+) Dark Green (#1c7600)
@@ -43,7 +45,7 @@ Palette:
 
 ## Alcohol Caiman
 
-![Alcohol Caiman](https://media-protected.taiga.io/attachments/6/d/0/1/aabdea26b15838fe22e688487b16014dd6e73f280534be5f2cd8bc3fbfc6/alcohol-caiman.png?token=ZlX5xg%3AZ03UiRm1dH7l8Lmte73disPmR2sAeNH8je19ib_HQzohCMe8817gwa-Mpb5q1iRFtu_4y7cLbrKc0o1oylhd5g#_taiga-refresh=wikipage:2901025)
+![Alcohol Caiman](https://imagizer.imageshack.com/img924/5733/EKrEHk.png)
 
 Palette:
 - ![#b41099](https://via.placeholder.com/15/b41099/000000?text=+) Purple (#b41099)
