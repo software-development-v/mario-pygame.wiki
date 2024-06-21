@@ -48,7 +48,7 @@ document_url: https://docs.google.com/document/d/1cVmSF7UTHlagSNmJG84NugcGGGDKQ9
 ### Test Report: 
 - A detailed document summarizing the results of the executed test cases, including the defects found and the results obtained.
 
-document_url: 
+document_url: https://docs.google.com/document/d/1Ic3knih1hcoxarXO-CviSgVWbwulirKocQZ-bcrrPtU/edit?usp=sharing
 
 ---
 
