@@ -1,4 +1,3 @@
-# TESTING DOCUMENTATION
 
 This is our testing documentation for 'Super Mario Bros', an adaptation developed with the Pygame library in Python, made with our own assets, music and a Bolivian inspired environment. At PURO PITON, we were dedicated to establishing a meticulous testing strategy, providing a comprehensive summary of the tests performed and a detailed plan to ensure the quality and functionality of the game itself. 
 
