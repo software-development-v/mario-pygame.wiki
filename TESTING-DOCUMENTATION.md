@@ -19,24 +19,46 @@ document_url:
 
 ---
 
-Test Case Template:
+### Test Case Template:
 - Ensure that all test cases follow a consistent format and include the required information.
 
-Test Case Document: 
+document_url: 
+
+---
+
+### Test Case Document: 
 - The planning of detailed test cases based on the test plan (This is done using the template).
 
 - Implementation of Risk-Based Testing (Risk-Based Prioritization).
 
 - Performance of the test cases as planned.
 
-Defect Report: 
+document_url: 
+
+---
+
+### Defect Report: 
 - Report of defects or bugs found during the execution of the test cases.
 
-Test Report: 
+document_url: 
+
+---
+
+### Test Report: 
 - A detailed document summarizing the results of the executed test cases, including the defects found and the results obtained.
 
-Test Summary:
+document_url: 
+
+---
+
+### Test Summary:
 - A brief and concise document summarizing the testing effort performed.
 
-Test Closure Report: 
+document_url: 
+
+---
+
+### Test Closure Report: 
 - Summarize the testing effort and provide recommendations for future improvements.
+
+document_url: 
