@@ -8,9 +8,9 @@ Although the initial project requirements were limited to the development of Mar
 ### Test Strategy:
 - Defines the overall testing approach and objectives.
 
-document_url: 
+document_url: https://docs.google.com/document/d/1AnUQSJSTAAha9E_v1enmnP7y2L_iiHUp1s1u2qPmGD8/edit?usp=sharing
 
---- https://docs.google.com/document/d/1AnUQSJSTAAha9E_v1enmnP7y2L_iiHUp1s1u2qPmGD8/edit?usp=sharing
+--- 
 
 ### Test Plan: 
 - Describe the test scope, approach and schedule.
