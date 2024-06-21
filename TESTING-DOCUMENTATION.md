@@ -55,7 +55,7 @@ document_url:
 ### Test Summary:
 - A brief and concise document summarizing the testing effort performed.
 
-document_url: 
+document_url: https://docs.google.com/document/d/1avgF9t_7CzHJy9Yd7LHbUkZ0VONQsU8pfN3MpLkoFNk/edit?usp=sharing
 
 ---
 
