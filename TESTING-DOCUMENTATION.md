@@ -5,8 +5,38 @@ Although the initial project requirements were limited to the development of Mar
 
 ## Project Test Documentation:
 
-Test Summary
+### Test Strategy:
+- Defines the overall testing approach and objectives.
 
-https://docs.google.com/document/d/1AnUQSJSTAAha9E_v1enmnP7y2L_iiHUp1s1u2qPmGD8/edit?usp=sharing
+document_url: 
 
-Test Strategy
+---
+
+### Test Plan: 
+- Describe the test scope, approach and schedule.
+
+document_url: 
+
+---
+
+Test Case Template:
+- Ensure that all test cases follow a consistent format and include the required information.
+
+Test Case Document: 
+- The planning of detailed test cases based on the test plan (This is done using the template).
+
+- Implementation of Risk-Based Testing (Risk-Based Prioritization).
+
+- Performance of the test cases as planned.
+
+Defect Report: 
+- Report of defects or bugs found during the execution of the test cases.
+
+Test Report: 
+- A detailed document summarizing the results of the executed test cases, including the defects found and the results obtained.
+
+Test Summary:
+- A brief and concise document summarizing the testing effort performed.
+
+Test Closure Report: 
+- Summarize the testing effort and provide recommendations for future improvements.
