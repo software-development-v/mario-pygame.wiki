@@ -62,4 +62,4 @@ document_url: https://docs.google.com/document/d/1avgF9t_7CzHJy9Yd7LHbUkZ0VONQsU
 ### Test Closure Report: 
 - Summarize the testing effort and provide recommendations for future improvements.
 
-document_url: 
+document_url: https://docs.google.com/document/d/1TpsFjwVE3xFDFw61ducRYXTymDol97VRtEl8QLiHddE/edit?usp=sharing
