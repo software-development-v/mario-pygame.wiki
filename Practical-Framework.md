@@ -11,53 +11,43 @@ graph TD
     B --> C[Pygame]:::box,rect
 ```
 
-
-### Justificacion del Tech Stack:
+### Justification of the Tech Stack:
 
 #### Python:
-- Fácil de Aprender y Usar:
 
-   Python es fácil de aprender y usar, lo que permite a los desarrolladores concentrarse en las funcionalidades core del juego en lugar de preocuparse por la programación complicada.
+**Easy to Learn and Use:**
 
-- Muchos Recursos Disponibles:
+Python is easy to learn and use, allowing developers to focus on the core functionalities of the game instead of worrying about complex programming.
 
-   Hay muchos programas y herramientas bien documentadas disponibles para hacer juegos con Python, lo que facilita el proceso de hacer juegos , ya que la basta comunidad aporta  con projectos de juegos e incluso bibliotecas que aceleran el desarrollo.
-   
+**Many Available Resources:**
 
-- Portabilidad:
+There are many well-documented programs and tools available for making games with Python, facilitating the game development process since the vast community contributes with game projects and even libraries that speed up development.
 
-   Python es multiplataforma , lo que nos permite ejecutarlo en cualquier lugar y como es interpretado se hace mas facil la portacion de aplicaciones en python a otras plataformas
+**Portability:**
 
+Python is cross-platform, which allows us to run it anywhere, and since it is interpreted, it makes the porting of Python applications to other platforms easier.
 
-- Conocimiento del lenguaje:
+**Knowledge of the Language:**
 
-  En el equipo todos tienen conocimiento y experiencia en el lenguaje por lo cual empezar con el projecto sera mucho mas rapido
+Everyone on the team has knowledge and experience with the language, which will make starting the project much faster.
 
+#### Pygame:
 
-### Pygame
+**Flexibility and Total Control:**
 
-- Flexibilidad y Control Total
+Pygame offers total control over all aspects of the game, allowing specific customization and a detailed understanding of the internal workings of video games.
 
+**Community and Resources:**
 
-   Pygame ofrece control total sobre todos los aspectos del juego, permitiendo personalización específica y comprensión detallada del funcionamiento interno de los videojuegos.
+Pygame has an active community that provides support, tutorials, and code examples, facilitating problem-solving and continuous learning.
 
+**Cost-Effectiveness:**
 
-- Comunidad y Recursos
+Pygame is open-source and free, ideal for students, hobbyists, and small development studios that do not want to invest in expensive software licenses.
 
+**Integration with Other Libraries:**
 
-   Pygame cuenta con una comunidad activa que proporciona soporte, tutoriales y ejemplos de código, facilitando la resolución de problemas y el aprendizaje continuo.
-
-- Coste-Efectividad
-
-
-   Pygame es de código abierto y gratuito, ideal para estudiantes, aficionados y pequeños estudios de desarrollo que no quieren invertir en costosas licencias de software.
-
-- Integración con Otras Bibliotecas
-
-
-   Pygame se integra fácilmente con otras bibliotecas de Python, como NumPy y SciPy, ampliando las capacidades del desarrollo de juegos.
-
-
+Pygame easily integrates with other Python libraries, such as NumPy and SciPy, extending the capabilities of game development.
 ### POCs
 
 1. [POC - Camera scrolling (simulation) and map display](https://tree.taiga.io/project/denis-gandel-puro-piton/wiki/poc-camera-scrolling-simulation-and-map-display)
