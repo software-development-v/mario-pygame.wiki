@@ -41,7 +41,7 @@ document_url: https://jalafoundation-my.sharepoint.com/:x:/g/personal/jheremy_ta
 ### Defect Report: 
 - Report of defects or bugs found during the execution of the test cases.
 
-document_url: 
+document_url: https://docs.google.com/document/d/1cVmSF7UTHlagSNmJG84NugcGGGDKQ9yypVQI0vNzor0/edit?usp=sharing
 
 ---
 
