@@ -3,6 +3,14 @@
 The main idea in the generation of our palettes is to implement a separation of colors for each area, BACKGROUND and GAME, in order to improve the player's experience.
 
 # BACKGROUND
+![big_bush_recolored](https://github.com/software-development-v/mario-pygame/assets/124217970/eebcc269-6511-41f8-9700-3387caf0c6a3)
+![big_tree](https://github.com/software-development-v/mario-pygame/assets/124217970/3655a424-3b0d-43bc-8df9-198be6eeb280)
+![medium_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/ffdf1a60-5acf-44e1-b21d-94ab74b7d539)
+![medium_tree](https://github.com/software-development-v/mario-pygame/assets/124217970/6c467d03-a376-4f7e-af8b-281758d0aa00)
+![small_bush](https://github.com/software-development-v/mario-pygame/assets/124217970/04969190-7ada-4fe1-8538-a5ba5a74c30e)
+![small_tree](https://github.com/software-development-v/mario-pygame/assets/124217970/6aa7937c-ae18-4704-9770-35ff39fcdca2)
+
+
 > Objective: To generate serenity and avoid distractions.
 
 Our game background is designed with soft, neutral colors to create a sense of tranquility. This helps to avoid distractions and sensory overload, providing a smooth and pleasant gaming experience.
