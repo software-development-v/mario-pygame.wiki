@@ -11,6 +11,7 @@ graph TD
     B --> C[Pygame]:::box,rect
 ```
 
+
 ### Justification of the Tech Stack:
 
 #### Python:
@@ -48,6 +49,8 @@ Pygame is open-source and free, ideal for students, hobbyists, and small develop
 **Integration with Other Libraries:**
 
 Pygame easily integrates with other Python libraries, such as NumPy and SciPy, extending the capabilities of game development.
+
+
 ### POCs
 
 1. [POC - Camera scrolling (simulation) and map display](https://tree.taiga.io/project/denis-gandel-puro-piton/wiki/poc-camera-scrolling-simulation-and-map-display)
