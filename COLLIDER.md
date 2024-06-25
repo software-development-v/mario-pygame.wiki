@@ -101,3 +101,10 @@ Collider size: 4 x 16 pixels
 Collider scaled size: 15 x 60 pixels
 
 ![Flag pipe](https://imagizer.imageshack.com/img924/2066/v84CfQ.png)
+
+## FLAG SUPPORT
+Collider size: 32 x 3 pixels
+
+Collider scaled size: 120 x 11.25 pixels
+
+![Flag support](https://imagizer.imageshack.com/img924/1556/tpn1te.png)
