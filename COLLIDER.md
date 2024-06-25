@@ -81,9 +81,23 @@ Collider scaled size: 45 x 45 pixels
 
 ![Coca plant](https://imagizer.imageshack.com/img923/7676/qEfLZ4.png)
 
+## COCA BALL
+Collider size: 8 x 8 pixels
+
+Collider scaled size: 30 x 30 pixels
+
+![Coca ball](https://imagizer.imageshack.com/img923/3967/ogsVAJ.png)
+
 ## ALCOHOL CAIMAN
 Collider size: 12 x 16 pixels
 
 Collider scaled size: 45 x 60 pixels
 
 ![Alcohol caiman](https://imagizer.imageshack.com/img922/4430/WzHyfj.png)
+
+## FLAG PIPE
+Collider size: 4 x 16 pixels
+
+Collider scaled size: 15 x 60 pixels
+
+![Flag pipe](https://imagizer.imageshack.com/img924/2066/v84CfQ.png)
