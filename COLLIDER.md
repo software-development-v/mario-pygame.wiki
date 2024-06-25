@@ -21,12 +21,21 @@ Collider scaled size: 60 x 60 pixels
 
 ![Any blocks collider](https://imagizer.imageshack.com/img924/420/sh6v7w.png)
 
-## PIPE
-Collider size: 28 x 32 pixels
+## PIPE HEAD BIG AND PIPE BODY
+Collider size: 32 x 32 pixels
 
-Collider scaled size: 105 x 120 pixels
+Collider scaled size: 120 x 120 pixels
 
-![Pipe collider](https://imagizer.imageshack.com/img922/8404/ZRng08.png)
+![Pipe collider](https://imagizer.imageshack.com/img922/8868/ZMInCW.png)
+
+![Pipe collider](https://imagizer.imageshack.com/img924/8826/OyJy8A.png)
+
+## PIPE HEAD SMALL
+Collider size: 32 x 16 pixels
+
+Collider scaled size: 120 x 60 pixels
+
+![Pipe collider](https://imagizer.imageshack.com/img923/90/nB3O7t.png)
 
 ## COIN
 Collider size: 9 x 15 pixels
